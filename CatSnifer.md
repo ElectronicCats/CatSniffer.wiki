@@ -1,1 +1,0 @@
-[[/assets/nombre_de_imagen.png]]
