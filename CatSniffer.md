@@ -30,7 +30,7 @@ CatSniffer integrates a switch that allow the user work between 3 types of frecu
 * Zigbee2mqtt
 * Z-Stack-firmware
 
-## Prerequisites for build firmware
+## Pre-requisites for build firmware
 * CCS version: The packet sniffer firmware has been tested with CCS 10.2.
 * SimpleLink CC13x2 and CC26x2 SDK 4.40.04.04
 * Python 3
