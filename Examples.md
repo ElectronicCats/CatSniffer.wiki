@@ -9,6 +9,4 @@ To start, follow the next directory path to find “SerialPassthrough.ino”. _C
 
 To understand properly how does this firmware works, an explanation will be given.
 
-The first variable that appears is call **baud**
-
-La primera variable declarada es  “Baud” (esta indica la velocidad de transmisión de datos entre dos dispositivos). Esta variable es importante para comunicarnos con ciertas aplicaciones de TI, debido a que se debe trabajar con un valor específico de Baudrate (deberá investigar cual es la que más se acople a sus requerimientos).
+The first variable that appears is call **baud** (it indicates the data transmission speed between two or more devices). This variable plays an important rol because some of the TI applications needs an specific value of Baudrate (it's necessary to search wich value of bauderate will work with your necessities).
