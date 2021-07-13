@@ -26,4 +26,13 @@ As final part in this example, firware auto adjust the **baud** value if it's ne
 
 [[/assets/foto6.jpg]]
 
+# Serial Passthrough with Bootloader
+
+This example will be a combination of the previous example, adding a function that allows the CC1352 enter in bootloader mode. This action will allow the user flash CC1352 chip with own firmwawres.
+
+The firmware of this example will be found by following the next directory path: _CatSniffer → FirmwareSAMD → SerialPassthroughwithboot_. When onpen the example, the next windows will appear.
+
+[[/assets/foto7.jpg]]
+
+
 
