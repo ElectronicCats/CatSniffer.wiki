@@ -5,6 +5,7 @@ To enter this mode, press the reset button twice. LED1 will blink slowly and tha
 
 //Photo
 
-To enter in bootloader mode with the CC1352, please go and check the arduino example Serial Pass Through con Bootloader. 
+## CC1352R1F3
+To enter in bootloader mode with the CC1352, please go and check the arduino example Serial Pass Through con Bootloader. That example put CC1352 in bootloader mode through firmware.
 
 //Photo
