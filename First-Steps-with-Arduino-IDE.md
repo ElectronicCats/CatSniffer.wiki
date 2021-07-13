@@ -41,6 +41,12 @@ https://electroniccats.github.io/Arduino_Boards_Index/package_electroniccats_ind
 
 [[/assets/foto0_5.jpg]]
 
+In tools --> Boards, scroll down in the boards list you can see the Electronic Cat´s boards.
+
+[[/assets/foto1.jpg]]
+
+
+
 
 
 
