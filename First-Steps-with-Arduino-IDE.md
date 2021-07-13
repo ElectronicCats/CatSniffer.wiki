@@ -17,3 +17,12 @@ After you have the Arduino IDE, you will have to install our boards, don't worry
 You must install the boards SAMD of Arduino(version 1.6.11 o later)
 In the menu bar select tools --> boards --> Board Manager --> Arduino SAMD Boards 32 bit M0.
 
+[[/assets/foto0_1.jpg]]
+
+In the search bar write "SAMD" and then you can see the boards, click on install and wait to finish.
+
+[[/assets/foto0_2.jpg]]
+
+### Install "Electronic Cats" support
+To add board support for our products, start Arduino and open the Preferences window (File > Preferences).
+
