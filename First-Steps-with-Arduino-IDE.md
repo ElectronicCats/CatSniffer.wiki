@@ -6,3 +6,5 @@ You need to download and install Arduino IDE,  you can find it here at different
 https://www.arduino.cc/en/software
 
 After installing Arduino IDE you will see the next window
+
+[[/assets/foto0.jpg]]
