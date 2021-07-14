@@ -27,4 +27,8 @@ Follow the next steps to install Wireshark:
 6. Once the Wireshark installation finish, proceed with the SmartRF Packet 2 installation.
 
 # Connect Wireshark
+To transfer data from SmartRF Sniffer Agent to Wireshark, follow the next steps:
 
+1. Open SmartRF Sniffer 2.
+
+2. Select _Options -> Data Output_ 
