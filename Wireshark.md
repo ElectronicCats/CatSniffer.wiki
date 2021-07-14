@@ -43,5 +43,5 @@ To transfer data from SmartRF Sniffer Agent to Wireshark, follow the next steps:
 
 [[/assets/foto17_3.jpg]]
 
-
+6. Run Whireshark from the new shortcut and capture the data that sends SmartRF Sniffer Agent.
 
