@@ -1,8 +1,8 @@
-## Intallation of Wireshark
-
 "Wireshark is the world’s foremost and widely-used network protocol analyzer. It lets you see what’s happening on your network at a microscopic level and is the de facto (and often de jure) standard across many commercial and non-profit enterprises, government agencies, and educational institutions." 
 
 TI recommend to install this software first, so while the SmartRF Packet Sniffer 2 installation is in progress, Wireshark will be detected and easily link to SmartRF Packet Sniffer 2.
+
+# Intallation of Wireshark
 
 Follow the next steps to install Wireshark:
 
@@ -25,4 +25,6 @@ Follow the next steps to install Wireshark:
 [[/assets/foto17.jpg]]
 
 6. Once the Wireshark installation finish, proceed with the SmartRF Packet 2 installation.
+
+# Connect Wireshark
 
