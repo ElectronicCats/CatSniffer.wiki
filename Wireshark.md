@@ -31,6 +31,17 @@ To transfer data from SmartRF Sniffer Agent to Wireshark, follow the next steps:
 
 1. Open SmartRF Sniffer 2.
 
-2. Select _Options -> Data Output_ 
+2. Select _Options -> Data Output_
 
 [[/assets/foto17_1.jpg]]
+
+4. When the _Data Output_ window appear, check the option **Use Pipe(Vista or higher)**
+
+[[/assets/foto17_2.jpg]]
+
+5. Create a new Wireshark desktop shortcut and open the propierties. Modify the section **Target** like this: C:\<path>\wireshark.exe" -i\\.\pipe\tiwspc_data -k 
+
+[[/assets/foto17_3.jpg]]
+
+
+
