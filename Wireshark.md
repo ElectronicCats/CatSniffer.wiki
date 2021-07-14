@@ -32,3 +32,5 @@ To transfer data from SmartRF Sniffer Agent to Wireshark, follow the next steps:
 1. Open SmartRF Sniffer 2.
 
 2. Select _Options -> Data Output_ 
+
+[[/assets/foto17_1.jpg]]
