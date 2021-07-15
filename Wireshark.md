@@ -29,6 +29,12 @@ Follow the next steps to install Wireshark:
 # Connect Wireshark
 To transfer data from SmartRF Sniffer Agent to Wireshark, follow the next steps:
 
+1. Open Wireshark and go to _Help -> About Wireshark_
+
+[[/assets/foto32.jpg]]
+
+
+
 1. Open SmartRF Sniffer 2.
 
 2. Select _Options -> Data Output_
