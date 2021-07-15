@@ -39,7 +39,7 @@ To transfer data from SmartRF Sniffer Agent to Wireshark, follow the next steps:
 * tirpi-x(86/64)-2x.dll
 * ti-ble-packet-info-x(86/64)-2x.dll
 
-
+[[/assets/foto33.jpg]]
 
 3. If the plugins are in, proceed to open SmartRF Sniffer 2.
 
