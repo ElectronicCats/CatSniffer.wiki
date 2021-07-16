@@ -17,6 +17,9 @@ Using Python as a flashing tool it's easy, follow the next stepts to get ready:
 * `pip insall intelhext`
 * `pip install python-magic`
 
+[[assets/foto53.jpg]]
 
-4. 
+4. When the installation finish, open a new "cmd" window or clean the console with `cls`. Then go to the next path:_CatStick -> cc2538-bsl_ 
+
+[[assets/foto54.jpg]]
 
