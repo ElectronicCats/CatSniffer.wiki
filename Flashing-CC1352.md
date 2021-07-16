@@ -7,7 +7,17 @@ Using Python as a flashing tool it's easy, follow the next stepts to get ready:
 
 [[assets/foto51.jpg]]
 
-2. When the dowload finishes, install the software and when it ends you must install some plugins. On the search bara write "CMD" and execute the application as administrator.
+2. When the dowload finishes, install the software and that the installation ends. Some plugins are required, on the search bara write "CMD" and execute the application as administrator.
 
 [[assets/foto52.jpg]]
+
+3. Execute the following line codes to install the plugins:
+
+* `pip install pyserial`
+* `pip insall intelhext`
+* `pip install python-magic`
+
+[[assets/foto53.jpg]]
+
+4. 
 
