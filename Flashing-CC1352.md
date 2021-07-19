@@ -64,11 +64,11 @@ In this subsection another option to flash your CC1352 is shown. Using in this c
 
 [[assets/foto61.jpg]]
 
-6. When the .hex file it's selected, mark the box of **Erease, Program and Verify**. When everything it's prepared click on the blue _play_ button.
+6. When the .hex file it's selected, mark the box of **Erease, Program and Verify**. When everything it's prepared click on the blue _play_ button to flash your CC1352.
 
 [[assets/foto62.jpg]]
 
-
+7. 
 
 
 
