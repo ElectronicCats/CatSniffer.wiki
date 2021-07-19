@@ -40,3 +40,10 @@ Using Python as a flashing tool it's easy, follow the next stepts to get ready:
 9. Push the _reset_ button on your CatSniffer and then write in console `python cc2538-bsl.py -e -w -v -p COM39 sniffer_fw_CC1352R.hex`. the comand `-e` erease the memory and then `-w` write on the chip and `-v` verify the image, the last parameter is the name of the file with extension. The .hex file must be on the folder **cc2538-bsl**.
 
 [[assets/foto58.jpg]]
+
+10. This was the procedure to flash the CC1352 with python.
+
+## Flashing with Flash Programer 2 from TI
+
+
+ 
