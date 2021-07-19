@@ -13,5 +13,5 @@ Many causes could be the responsable, here are some solutions:
 
 * On SmartRF Sniffer, go to _Options > Serial Port Settings_.
 
-[[/assets/foto63.jpg]]
+[[/assets/foto64.jpg]]
 
