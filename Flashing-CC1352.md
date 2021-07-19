@@ -23,6 +23,20 @@ Using Python as a flashing tool it's easy, follow the next stepts to get ready:
 
 [[assets/foto54.jpg]]
 
-5. Write down the next code line: `python cc2538-bsl.py -h`.
+5. Write down the next code line: `python cc2538-bsl.py -h`. The menu of the script will apear.
 
 [[assets/foto55.jpg]]
+
+6. To continue with the process you need to know wich COM port number has been asigned to your CatSniffer. Go to _Device Manager_ and look for your CatSniffer device. For this example COM39 it's what we looking for.
+
+[[assets/foto56.jpg]]
+
+7. Upload the firmware **Serial Pass Through con Bootloader** to your CatSnifer so the CC1352 chip could enter in bootloader mode.
+
+8. Return to the "cmd" console and write `python cc2538-bsl.py -p COM39`. The comand `-p` is used to open the port, if the port opened then the connection was succeful. 
+
+[[assets/foto57.jpg]]
+
+9. Push the _reset_ button on your CatSniffer and then write in console `python cc2538-bsl.py -e -w -v -p COM39 sniffer_fw_CC1352R.hex`. the comand `-e` erease the memory and then `-w` write on the chip and `-v` verify the image, the last parameter is the name of the file with extension. The .hex file must be on the folder **cc2538-bsl**.
+
+[[assets/foto58.jpg]]
