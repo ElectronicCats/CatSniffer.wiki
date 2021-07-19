@@ -41,7 +41,7 @@ This problem could exist for differents causes, here are some posible solutions:
 
 * Verify that CatSniffer has the right COM number in _configuration.yaml_. If the COM number is wrong then change it by checking this value on **Device Manager**
 
-* Confirm that CC1352 chip has been flashed with _CC1352P2_CC2652P_launchpad_coordinator_20210120.hex_ file. If it is not the case, flash the chip using any of way shown in [Flashing CC1352](https://github.com/ElectronicCats/CatSniffer/wiki/Flashing-CC1352)
+* Confirm that CC1352 chip has been flashed with _CC1352P2_CC2652P_launchpad_coordinator_20210120.hex_ file. If it is not the case, flash the chip using the [Flashing CC1352](https://github.com/ElectronicCats/CatSniffer/wiki/Flashing-CC1352) section.
 
 
 
