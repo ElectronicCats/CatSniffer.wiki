@@ -60,5 +60,18 @@ In this subsection another option to flash your CC1352 is shown. Using in this c
 
 [[assets/foto60.jpg]]
 
+5. The next step is to choose the ".hex" file, click on **Browse** and then select the .hex file.
+
+[[assets/foto61.jpg]]
+
+6. When the .hex file it's selected, mark the box of **Erease, Program and Verify**. When everything it's prepared click on the blue _play_ button.
+
+[[assets/foto62.jpg]]
+
+
+
+
+
+
 
  
