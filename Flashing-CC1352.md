@@ -19,7 +19,10 @@ Using Python as a flashing tool it's easy, follow the next stepts to get ready:
 
 [[assets/foto53.jpg]]
 
-4. When the installation finish, open a new "cmd" window or clean the console with `cls`. Then go to the next path:_CatStick -> cc2538-bsl_ 
+4. When the installation finish, open a new "cmd" window or clean the console with `cls`. Then go to the next path: _CatStick -> cc2538-bsl_ 
 
 [[assets/foto54.jpg]]
 
+5. Write down the next code line: `python cc2538-bsl.py -h`.
+
+[[assets/foto55.jpg]]
