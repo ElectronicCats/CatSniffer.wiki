@@ -1,5 +1,7 @@
 In this section you will find questions and aswers to some of the problems that could exist in your process with CatSniffer.
 
+
+
 ### What if SmartRF Packet Sniffer 2 doesen't detect my board?
 Many causes could be the responsable, here are some solutions:
 
