@@ -23,7 +23,7 @@ Many causes could be the responsable, here are some solutions:
 
 [[/assets/foto66.jpg]]
 
-### Why I got the next error: _unistd.h no such file or directory_?
+### Why I got the error: _unistd.h no such file or directory_?
 
 The cause of this error is that this file is for Linux SO, when you used Windows SO the system can not find this file and that's why this error appears. So don't worry, Zigbee2MQTT will work fine.
 
