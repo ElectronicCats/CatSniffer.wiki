@@ -46,13 +46,19 @@ Using Python as a flashing tool it's easy, follow the next stepts to get ready:
 ## Flashing with Flash Programer 2 from TI
 In this subsection another option to flash your CC1352 is shown. Using in this case a software from Texas Instruments, follow the next tutorial to flash the chip:
 
-1.  Upload the firmware _SerialPassThroughwithboot.ino_ to your CatSniffer.
+1. Following th next link: https://www.ti.com/tool/FLASH-PROGRAMMER#downloads download and install this software.
 
-2. Run _Flash Programer 2_ and you will see a window like below.
+[[assets/foto59_0.jpg]]
+
+2. Upload the firmware _SerialPassThroughwithboot.ino_ to your CatSniffer.
+
+3. Run _Flash Programer 2_ and you will see a window like below.
 
 [[assets/foto59.jpg]]
 
-3. On the left bar **Coneted Devices** will appear all the devices connected to the PC, look for your CatSniffer COM and then an option called **unknown** will shown, select the target chip in this case it will be **CC1352R**
+4. On the left bar **Coneted Devices** will appear all the devices connected to the PC, look for your CatSniffer COM and then in the option **unknown**, select the target chip. In this case it will be **CC1352R**
 
 [[assets/foto60.jpg]]
+
+
  
