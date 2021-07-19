@@ -72,7 +72,7 @@ In this subsection another option to flash your CC1352 is shown. Using in this c
 
 [[assets/foto63.jpg]]
 
-
+8. Now you ready to work with your CatSniffer. Enjoy!
 
 
 
