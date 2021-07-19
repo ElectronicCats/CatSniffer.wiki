@@ -10,5 +10,5 @@ Now that all the enviroment it's ready, follow the next stepts to build your own
 
 1. Open CCS and select the _firmware_TI_PACKET_SNIFFER_ folder as your workspace.
 
-[[/assets/foto69.jpg]]
+
 
