@@ -24,3 +24,28 @@ Many causes could be the responsable, here are some solutions:
 [[/assets/foto66.jpg]]
 
 ### Why I got the next error: _unistd.h no such file or directory_?
+
+The cause of this error is that this file is for Linux SO, when you used Windows SO the system can not find this file and that's why this error appears. So don't worry, Zigbee2MQTT will work fine.
+
+[[/assets/foto67.jpg]]
+
+### Why CatSniffer can not connect with Zigbee2MQTT?
+
+[[/assets/foto68.jpg]]
+
+This problem could exist for differents causes, here are some posible solutions:
+
+* Be sure that CatSniffer board were correctly connected to PC. Try unplug and plug in again.
+
+* Check that CatSniffer has uploaded the _Serial Passthrough_. If not try to upload again the firmware.
+
+* Verify that CatSniffer has the right COM number in _configuration.yaml_. If the COM number is wrong then change it by checking this value on **Device Manager**
+
+* Confirm that CC1352 chip has been flashed with _CC1352P2_CC2652P_launchpad_coordinator_20210120.hex_ file. If it is not the case, flash the chip using the [Flashing CC1352](https://github.com/ElectronicCats/CatSniffer/wiki/Flashing-CC1352) section.
+
+
+
+
+
+
+
