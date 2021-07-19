@@ -1,4 +1,4 @@
-In this section the user will found how to create their own .hex file. 
+In this section the user will learn how to create their own .hex file. 
 
 There are some prerequisites to make your .hex files compatible with CatSniffer:
 
