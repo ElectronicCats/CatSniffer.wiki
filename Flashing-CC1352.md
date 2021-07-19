@@ -68,7 +68,9 @@ In this subsection another option to flash your CC1352 is shown. Using in this c
 
 [[assets/foto62.jpg]]
 
-7. 
+7. When the flash finishes, the green bar below will indicated that the process was succesful. 
+
+[[assets/foto63.jpg]]
 
 
 
