@@ -43,5 +43,10 @@ _C:\path\CatSniffer\firmware_TI_PACKET_SNIFFER\sniffer_fw\ide\cc1352p1lp\ccs_. S
 
 9. Now go to **ccfg.c** file and change the next values:
 
-* `SET_CCFG_BL_CONFIG_BOOTLOADER_ENABLE`      `0xC5`
+* `SET_CCFG_BL_CONFIG_BOOTLOADER_ENABLE...............0xC5`
+* `SET_CCFG_BL_CONFIG_BL_LEVEL.........................0x0`
+* `SET_CCFG_BL_CONFIG_BL_PIN_NUMBER...................0x0F`
+* `SET_CCFG_BL_CONFIG_BL_ENABLE.......................0xC5`
+
+
 
