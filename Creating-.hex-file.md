@@ -28,8 +28,10 @@ When the installation of both software were finished, follow the next steps to b
 
 [[/assets/foto73.jpg]]
 
+6. Now select the option **Import Project**, in the window choose the option **Select search-directory** and browse the next path: 
+_C:\path\CatSniffer\firmware_TI_PACKET_SNIFFER\sniffer_fw\ide\cc1352p1lp\ccs_. Select the option _sniffer_fw_ and click on **finish**.
 
-
+[[/assets/foto74.jpg]]
 
 
 
