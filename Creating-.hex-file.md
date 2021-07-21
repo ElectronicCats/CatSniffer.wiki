@@ -8,16 +8,27 @@ There are some prerequisites to make your .hex files compatible with CatSniffer:
 
 When the installation of both software were finished, follow the next steps to build hex file:
 
-1. Create a new folder inside of _firmware_TI_PACKET_SNIFFER_ folder or anywhere you like. This new folder will be our workspace.
+1. Create a new folder inside of _firmware_TI_PACKET_SNIFFER_ folder or anywhere you like. Here is an example, this new folder will be our workspace.
 
 [[/assets/foto69.jpg]]
 
-2. When CCS run with the new workspace, go to _Window > Preferences > Code Composer Studio > Products_. In discovered prodcuts select **4.40.4.04** and click "install", then select the path where it was installed. The SimpleLink will be added and now the projects could be opened and build. 
+2. Open CCS and choose this new folder for workspace.
 
 [[/assets/foto70.jpg]]
 
+3. When CCS runs, go to _Window > Preferences_.
 
-3. Go to _Import Project_ and in browse section select the folowing path: _C:\path\CatSniffer\firmware_TI_PACKET_SNIFFER\sniffer_fw_. Then select this **CC1352P1LP**.
+[[/assets/foto71.jpg]]
+
+4. Now go to _Code Composer Studio > Products_.
+
+[[/assets/foto72.jpg]]
+
+5. Select in **Discovered products** the _SimpleLink CC13x2 26x2 SDK_ and press install. Choose the path where SDK were installed and click on **Apply and Close**.
+
+[[/assets/foto73.jpg]]
+
+
 
 
 
