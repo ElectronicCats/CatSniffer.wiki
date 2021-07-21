@@ -33,5 +33,20 @@ _C:\path\CatSniffer\firmware_TI_PACKET_SNIFFER\sniffer_fw\ide\cc1352p1lp\ccs_. S
 
 [[/assets/foto74.jpg]]
 
+7. When the project finish to import, do a right click on the project **sniffer_fw** and go down to properties.
+
+[[/assets/foto75.jpg]]
+
+8. In **Properties** window go to _Arm Hex Utility_ and mark the option _Enable Arm Hex Utility_, click on **Apply and Close**.
+
+[[/assets/foto76.jpg]]
+
+9. Now go to **ccfg.c** file and change the next values:
+
+* `SET_CCFG_BL_CONFIG_BOOTLOADER_ENABLE...............0xC5`
+* `SET_CCFG_BL_CONFIG_BL_LEVEL.........................0x0`
+* `SET_CCFG_BL_CONFIG_BL_PIN_NUMBER...................0x0F`
+* `SET_CCFG_BL_CONFIG_BL_ENABLE.......................0xC5`
+
 
 
