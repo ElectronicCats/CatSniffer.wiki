@@ -41,12 +41,23 @@ _C:\path\CatSniffer\firmware_TI_PACKET_SNIFFER\sniffer_fw\ide\cc1352p1lp\ccs_. S
 
 [[/assets/foto76.jpg]]
 
-9. Now go to **ccfg.c** file and change the next values:
+9. Now go to **ccfg.c** file and change the next values to enable the bootloader mode on CC1352:
 
 * `SET_CCFG_BL_CONFIG_BOOTLOADER_ENABLE...............0xC5`
 * `SET_CCFG_BL_CONFIG_BL_LEVEL.........................0x0`
 * `SET_CCFG_BL_CONFIG_BL_PIN_NUMBER...................0x0F`
 * `SET_CCFG_BL_CONFIG_BL_ENABLE.......................0xC5`
 
+[[/assets/foto77.jpg]]
 
+10. To build the project, do a right click on the **sniffer_fw** and then **Build Project**. and wait till it finish.
+
+[[/assets/foto78.jpg]]
+
+11. The hex file will appear on the path: _C:\path\CatSniffer\firmware_TI_PACKET_SNIFFER\Build Example\sniffer_fw\Debug_
+
+
+[[/assets/foto79.jpg]]
+
+Now you are ready to creat your own hex files and upload to CatSniffer.
 
