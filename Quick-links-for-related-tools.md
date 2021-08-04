@@ -6,4 +6,5 @@ Download links for some of the tools you might need:
 * [UNIFLASH](https://www.ti.com/tool/download/UNIFLASH)
 * [Wireshark Downloads Mirror](https://1.as.dl.wireshark.org/)
 * [SmartRF Packet Sniffer](https://www.ti.com/tool/PACKET-SNIFFER)
+* [whsniff](https://github.com/homewsn/whsniff)
 
