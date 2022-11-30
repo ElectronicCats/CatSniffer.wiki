@@ -4,4 +4,4 @@ CatSniffer (:smirk_cat:) is an original multiprotocol, and multiband board made 
 
 [[/assets/CatSniffer-Bottons.png]]
 
-Learn more about the [CatSniffer](https://github.com/ElectronicCats/CatSniffer/wiki/01.-CatSniffer).
+Learn more about the [CatSniffer](https://github.com/ElectronicCats/CatSniffer/wiki/01.-CatSniffer-technical-specifications).
