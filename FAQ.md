@@ -25,6 +25,12 @@ The CatSniffer can be used for a variety of purposes, including:
 
 You can learn more about the CatSniffer on the [CatSniffer website](https://electroniccats.com/store/catsniffer/).
 
+### ERROR: Timeout waiting for ACK/NACK after `Synch (0x55 0x55)`
+
+If you see this error when trying to load the python code, it means that your board is not in the bootloader.
+
+![imagen](https://github.com/ElectronicCats/CatSniffer/assets/40640735/33bb7301-924e-49fa-b779-02202234578f)
+
 ### What if SmartRF Packet Sniffer 2 doesn't detect my board?
 Many causes could be the responsible, here are some solutions:
 
