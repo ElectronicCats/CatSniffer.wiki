@@ -1,3 +1,30 @@
+### What is the CatSniffer?
+
+The CatSniffer is a powerful and versatile tool for IoT hacking and wireless security research. It is a portable, battery-powered device that can be used to sniff and analyze packets from a variety of wireless protocols, including LoRa, Bluetooth, Zigbee, and WiFi.
+
+### What are the features of the CatSniffer?
+
+The CatSniffer has a number of features that make it ideal for IoT hacking and wireless security research, including:
+
+* Support for a wide range of wireless protocols
+* Ability to sniff and analyze packets in real time
+* Ability to capture and save packets for later analysis
+* Powerful filtering and analysis tools
+* Easy-to-use interface
+
+### What can I do with the CatSniffer?
+
+The CatSniffer can be used for a variety of purposes, including:
+
+* Debugging IoT devices
+* Detecting security vulnerabilities in IoT networks
+* Conducting performance testing of IoT networks
+* Monitoring IoT traffic for malicious activity
+
+### Where can I learn more about the CatSniffer?
+
+You can learn more about the CatSniffer on the [CatSniffer website](https://electroniccats.com/store/catsniffer/).
+
 ### What if SmartRF Packet Sniffer 2 doesn't detect my board?
 Many causes could be the responsible, here are some solutions:
 
@@ -45,7 +72,4 @@ This problem could exist for differents causes, here are some posible solutions:
 ### What does this button do?
 
 ![CatSniffer-Bottons-01](https://user-images.githubusercontent.com/40640735/217364175-6e3af8df-e6b4-4fcd-9515-09ff02639f64.jpg)
-
-
-
 
