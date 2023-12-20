@@ -418,6 +418,8 @@ After downloading the core, you can upload the `.ino` files from the repository 
 
 This was the procedure to flash the CC1352 with python, enjoy now!
 
+https://github.com/ElectronicCats/CatSniffer/assets/139595394/713ab0c0-a383-4dd9-b744-e5ec867ad0a6
+
 For common issues with this method, please check our [FAQ section](https://github.com/ElectronicCats/CatSniffer/wiki/FAQ).
 
 ## Recover your board
