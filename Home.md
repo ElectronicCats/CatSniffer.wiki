@@ -4,5 +4,11 @@ CatSniffer (😼) is an innovative, multi-protocol, multi-band circuit board for
 
 ![01_CatSniffer_v3](https://github.com/ElectronicCats/CatSniffer/assets/139595394/3306c400-22ab-4c4b-b6fd-c26df9aac00a)
 
+<p align=center>
+<a href="<https://electroniccats.com/store/catsniffer/>">
+  <img src="https://electroniccats.com/wp-content/uploads/badge_store.png" width="200" height="104" />
+</a>
+</p>
+
 ### ⚠️ Disclaimer ⚠️
 CatSniffer is a wireless penetration testing tool intended solely for authorized security audits where applicable laws and regulations permit such usage. Before using this tool, it is essential to ensure compliance with all relevant legal requirements and obtain appropriate permissions from the relevant authorities. Electronic Cats/PWNLab holds no responsibility for any unauthorized tool use or resulting damages.
