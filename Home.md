@@ -5,7 +5,7 @@ CatSniffer (😼) is an innovative, multi-protocol, multi-band circuit board for
 ![01_CatSniffer_v3](https://github.com/ElectronicCats/CatSniffer/assets/139595394/3306c400-22ab-4c4b-b6fd-c26df9aac00a)
 
 <p align=center>
-<a href="<(https://electroniccats.com/store/catsniffer/)>">
+<a href="https://electroniccats.com/store/catsniffer/">
   <img src="https://electroniccats.com/wp-content/uploads/badge_store.png" width="200" height="104" />
 </a>
 </p>
