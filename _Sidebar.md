@@ -64,9 +64,18 @@
     * [Python tool (cc2538-bsl.py)](https://github.com/ElectronicCats/CatSniffer/wiki/05.-Upload-Firmware#python-tool-cc2538-bslpy)
   * [Recover your board](https://github.com/ElectronicCats/CatSniffer/wiki/05.-Upload-Firmware#recover-your-board)
 
-* [**Examples**](https://github.com/ElectronicCats/magspoof/wiki/6.-Examples)
-  * [MagSpoof V3](https://github.com/ElectronicCats/magspoof/wiki/6.-Examples#magspoog-v3)
-  * [MagSpoof V4](https://github.com/ElectronicCats/magspoof/wiki/6.-Examples#magspoof-v4)
-  * [New features available on MagSpoof V4](https://github.com/ElectronicCats/magspoof/wiki/6.-Examples#new-features-available-on-magspoof-v4)
+* [**Supported Software**](https://github.com/ElectronicCats/CatSniffer/wiki/06.-Supported-Software)
 
-* [**FAQs**](https://github.com/ElectronicCats/magspoof/wiki/7.-FAQs)
+* [**Examples**](https://github.com/ElectronicCats/CatSniffer/wiki/07.-Examples)
+  * [TI's SmartRf Packet Sniffer 2 + Wireshark](https://github.com/ElectronicCats/CatSniffer/wiki/07.-Examples#tis-smartrf-packet-sniffer-2--wireshark)
+  * [Sniffle in Console](https://github.com/ElectronicCats/CatSniffer/wiki/07.-Examples#sniffle-in-console)
+  * [Sniffle + Wireshark](https://github.com/ElectronicCats/CatSniffer/wiki/07.-Examples#sniffle--wireshark)
+  * [Pycatsniffer](https://github.com/ElectronicCats/CatSniffer/wiki/07.-Examples#pycatsniffer)
+
+* [**IoT protocols**](https://github.com/ElectronicCats/CatSniffer/wiki/08.-IoT-protocols)
+
+* [**Useful Links**](https://github.com/ElectronicCats/CatSniffer/wiki/09.-Useful-Links)
+
+* [**Restore CC1352**](https://github.com/ElectronicCats/CatSniffer/wiki/10.-Restore-CC1352)
+
+* [**FAQs**](https://github.com/ElectronicCats/CatSniffer/wiki/FAQ)
