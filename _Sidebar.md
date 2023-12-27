@@ -42,11 +42,20 @@
     * [airtag_spoofer_CC1352P_7](https://github.com/ElectronicCats/CatSniffer/wiki/03.-Firmwares-V3.X#airtag_spoofer_cc1352p_7)
     * [sniffer_fw_cc1252P_7](https://github.com/ElectronicCats/CatSniffer/wiki/03.-Firmwares-V3.X#sniffer_fw_cc1252p_7)
 
-
-
 * [**Firmwares V1.X & V2.X**](https://github.com/ElectronicCats/CatSniffer/wiki/04.-Firmwares-V1.X-&-V2.X)
-  * [Bootloader mode](https://github.com/ElectronicCats/magspoof/wiki/4.-First-Steps-with-MagSpoof-V3#bootloader-mode)
- 
+  * [SAMD21E17](https://github.com/ElectronicCats/CatSniffer/wiki/04.-Firmwares-V1.X-&-V2.X#samd21e17)
+    * [LoRaCatSniffer](https://github.com/ElectronicCats/CatSniffer/wiki/04.-Firmwares-V1.X-&-V2.X#loracatsniffer)
+    * [SX126x_PingPong_CatSniffer](https://github.com/ElectronicCats/CatSniffer/wiki/04.-Firmwares-V1.X-&-V2.X#sx126x_pingpong_catsniffer)
+    * [SerialPassthroughwithboot](https://github.com/ElectronicCats/CatSniffer/wiki/04.-Firmwares-V1.X-&-V2.X#serialpassthroughwithboot)
+    * [catSniffer_LoRa](https://github.com/ElectronicCats/CatSniffer/wiki/04.-Firmwares-V1.X-&-V2.X#catsniffer_lora)
+  * [CC1352P2](https://github.com/ElectronicCats/CatSniffer/wiki/04.-Firmwares-V1.X-&-V2.X#cc1352p2)
+    * [TI_PACKET_SNIFFER](https://github.com/ElectronicCats/CatSniffer/wiki/04.-Firmwares-V1.X-&-V2.X#ti_packet_sniffer)
+    * [airtag_scanner_CC1352P_2](https://github.com/ElectronicCats/CatSniffer/wiki/04.-Firmwares-V1.X-&-V2.X#airtag_scanner_cc1352p_2)
+    * [airtag_spoofer_CC1352P_2_LAUNCHXL_tirtos7_ticlang](https://github.com/ElectronicCats/CatSniffer/wiki/04.-Firmwares-V1.X-&-V2.X#airtag_spoofer_cc1352p_2_launchxl_tirtos7_ticlang)
+    * [ot-cc13x2-cc26x2](https://github.com/ElectronicCats/CatSniffer/wiki/04.-Firmwares-V1.X-&-V2.X#ot-cc13x2-cc26x2)
+  * [Creating your own firmware](https://github.com/ElectronicCats/CatSniffer/wiki/04.-Firmwares-V1.X-&-V2.X#creating-your-own-firmware-creating-your-own-hex-files)
+
+
 * [**First Steps with MagSpoof V4**](https://github.com/ElectronicCats/magspoof/wiki/5.-First-Steps-with-MagSpoof-V4)
   * [Installing Arduino IDE](https://github.com/ElectronicCats/magspoof/wiki/5.-First-Steps-with-MagSpoof-V4#installing-arduino-ide)
   * [Installing WCH Core](https://github.com/ElectronicCats/magspoof/wiki/5.-First-Steps-with-MagSpoof-V4#installing-wch-boards-core)
