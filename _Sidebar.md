@@ -1,4 +1,46 @@
-# CatSniffer
-CatSniffer (:smirk_cat:) is an innovative, multi-protocol, multi-band circuit board for sniffing, communicating, and attacking IoT (Internet of Things) devices. It was designed as a highly portable USB stick that integrates TI CC1352, Semtech SX1262, and Microchip SAMD21E17 (V1.x and V2.x)/RP2040 (V3.x). This board is a Swiss Army knife for IoT security researchers, developers, and enthusiasts. 
+<p align="center">
+    <img src="https://github.com/ElectronicCats/CayenneLPP/assets/107638696/7b9770c8-291a-43e6-b48e-32f049da0ec4" width=100%>
+</p>
 
-[Bring a CatSniffer home (:smirk_cat:)!](https://electroniccats.com/store/catsniffer/)
+* [**Home**](https://github.com/ElectronicCats/CatSniffer/wiki)
+
+* [**CatSniffer**](https://github.com/ElectronicCats/CatSniffer/wiki/01.-CatSniffer)
+  * [What is CatSniffer?](https://github.com/ElectronicCats/CatSniffer/wiki/01.-CatSniffer#what-is-catsniffer)
+  * [Technical Specifications](https://github.com/ElectronicCats/CatSniffer/wiki/01.-CatSniffer#technical-specifications)
+    * [v3.1](https://github.com/ElectronicCats/CatSniffer/wiki/01.-CatSniffer#v31)
+      * [Main Feature v3.X](https://github.com/ElectronicCats/CatSniffer/wiki/01.-CatSniffer#main-feature-v3x)
+      * [Supported protocols v3.X](https://github.com/ElectronicCats/CatSniffer/wiki/01.-CatSniffer#supported-protocols-v3x)
+    * [v1.X & v2.X](https://github.com/ElectronicCats/CatSniffer/wiki/01.-CatSniffer#v1x--v2x)
+      * [Main features v1.X & v2.X](https://github.com/ElectronicCats/CatSniffer/wiki/01.-CatSniffer#main-features-v1x--v2x)
+      * [Supported protocols v1.X & v2.X](https://github.com/ElectronicCats/CatSniffer/wiki/01.-CatSniffer#supported-protocols-v1x--v2x)
+    * [Differences between versions](https://github.com/ElectronicCats/CatSniffer/wiki/01.-CatSniffer#differences-between-versions)
+  * [Board Anatomy](https://github.com/ElectronicCats/CatSniffer/wiki/01.-CatSniffer#board-anatomy)
+  * [Block diagrams](https://github.com/ElectronicCats/CatSniffer/wiki/01.-CatSniffer#block-diagrams)
+  * [Schematic v3.1](https://github.com/ElectronicCats/CatSniffer/wiki/01.-CatSniffer#schematic-v31)
+  * [Schematic v3](https://github.com/ElectronicCats/CatSniffer/wiki/01.-CatSniffer#schematic-v31-1)
+  * [Schematic v2.X](https://github.com/ElectronicCats/CatSniffer/wiki/01.-CatSniffer#schematic-v2x)
+  * [Schematic v1.2](https://github.com/ElectronicCats/CatSniffer/wiki/01.-CatSniffer#schematic-v12)
+  * [Schematic v1.0](https://github.com/ElectronicCats/CatSniffer/wiki/01.-CatSniffer#schematic-v10)
+  
+
+* [**Understanding CatSniffer**](https://github.com/ElectronicCats/magspoof/wiki/3.-Understanding-MagSpoof)
+  * [Using the battery](https://github.com/ElectronicCats/magspoof/wiki/3.-Understanding-MagSpoof#using-the-battery)
+  * [Bootloader mode](https://github.com/ElectronicCats/magspoof/wiki/3.-Understanding-MagSpoof#bootloader-mode)
+
+* [**First Steps with MagSpoof V3**](https://github.com/ElectronicCats/magspoof/wiki/4.-First-Steps-with-MagSpoof-V3)
+  * [Installing Arduino IDE](https://github.com/ElectronicCats/magspoof/wiki/4.-First-Steps-with-MagSpoof-V3#installing-arduino-ide)
+  * [Installing Electronic Cats Boards Core](https://github.com/ElectronicCats/magspoof/wiki/4.-First-Steps-with-MagSpoof-V3#installing-electronic-cats-boards-core)
+  * [Bootloader mode](https://github.com/ElectronicCats/magspoof/wiki/4.-First-Steps-with-MagSpoof-V3#bootloader-mode)
+ 
+* [**First Steps with MagSpoof V4**](https://github.com/ElectronicCats/magspoof/wiki/5.-First-Steps-with-MagSpoof-V4)
+  * [Installing Arduino IDE](https://github.com/ElectronicCats/magspoof/wiki/5.-First-Steps-with-MagSpoof-V4#installing-arduino-ide)
+  * [Installing WCH Core](https://github.com/ElectronicCats/magspoof/wiki/5.-First-Steps-with-MagSpoof-V4#installing-wch-boards-core)
+  * [Bootloader mode](https://github.com/ElectronicCats/magspoof/wiki/5.-First-Steps-with-MagSpoof-V4#bootloader-mode)
+  * [Driver for Windows](https://github.com/ElectronicCats/magspoof/wiki/5.-First-Steps-with-MagSpoof-V4#driver-for-windows)
+
+* [**Examples**](https://github.com/ElectronicCats/magspoof/wiki/6.-Examples)
+  * [MagSpoof V3](https://github.com/ElectronicCats/magspoof/wiki/6.-Examples#magspoog-v3)
+  * [MagSpoof V4](https://github.com/ElectronicCats/magspoof/wiki/6.-Examples#magspoof-v4)
+  * [New features available on MagSpoof V4](https://github.com/ElectronicCats/magspoof/wiki/6.-Examples#new-features-available-on-magspoof-v4)
+
+* [**FAQs**](https://github.com/ElectronicCats/magspoof/wiki/7.-FAQs)
