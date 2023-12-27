@@ -56,11 +56,13 @@
   * [Creating your own firmware](https://github.com/ElectronicCats/CatSniffer/wiki/04.-Firmwares-V1.X-&-V2.X#creating-your-own-firmware-creating-your-own-hex-files)
 
 
-* [**First Steps with MagSpoof V4**](https://github.com/ElectronicCats/magspoof/wiki/5.-First-Steps-with-MagSpoof-V4)
-  * [Installing Arduino IDE](https://github.com/ElectronicCats/magspoof/wiki/5.-First-Steps-with-MagSpoof-V4#installing-arduino-ide)
-  * [Installing WCH Core](https://github.com/ElectronicCats/magspoof/wiki/5.-First-Steps-with-MagSpoof-V4#installing-wch-boards-core)
-  * [Bootloader mode](https://github.com/ElectronicCats/magspoof/wiki/5.-First-Steps-with-MagSpoof-V4#bootloader-mode)
-  * [Driver for Windows](https://github.com/ElectronicCats/magspoof/wiki/5.-First-Steps-with-MagSpoof-V4#driver-for-windows)
+* [**Upload Firmware**](https://github.com/ElectronicCats/CatSniffer/wiki/05.-Upload-Firmware)
+  * [RP2040 & SAMD21](https://github.com/ElectronicCats/CatSniffer/wiki/05.-Upload-Firmware#rp2040--samd21)
+    * [.UF2 Recommended for RP2040](https://github.com/ElectronicCats/CatSniffer/wiki/05.-Upload-Firmware#uf2-recommended-for-rp2040)
+    * [Arduino IDE & SAMD21](https://github.com/ElectronicCats/CatSniffer/wiki/05.-Upload-Firmware#arduino-ide---samd21)
+  * [CC1352P7/P1/R1](https://github.com/ElectronicCats/CatSniffer/wiki/05.-Upload-Firmware#cc1352p7p1r1)
+    * [Python tool (cc2538-bsl.py)](https://github.com/ElectronicCats/CatSniffer/wiki/05.-Upload-Firmware#python-tool-cc2538-bslpy)
+  * [Recover your board](https://github.com/ElectronicCats/CatSniffer/wiki/05.-Upload-Firmware#recover-your-board)
 
 * [**Examples**](https://github.com/ElectronicCats/magspoof/wiki/6.-Examples)
   * [MagSpoof V3](https://github.com/ElectronicCats/magspoof/wiki/6.-Examples#magspoog-v3)
