@@ -23,9 +23,14 @@
   * [Schematic v1.0](https://github.com/ElectronicCats/CatSniffer/wiki/01.-CatSniffer#schematic-v10)
   
 
-* [**Understanding CatSniffer**](https://github.com/ElectronicCats/magspoof/wiki/3.-Understanding-MagSpoof)
-  * [Using the battery](https://github.com/ElectronicCats/magspoof/wiki/3.-Understanding-MagSpoof#using-the-battery)
-  * [Bootloader mode](https://github.com/ElectronicCats/magspoof/wiki/3.-Understanding-MagSpoof#bootloader-mode)
+* [**Understanding CatSniffer**](https://github.com/ElectronicCats/CatSniffer/wiki/02.-Understanding-CatSniffer)
+  * [CatSniffer can operate in 3 different technologies](https://github.com/ElectronicCats/CatSniffer/wiki/02.-Understanding-CatSniffer#catsniffer-can-operate-in-3-different-technologies)
+  * [Compatible Protocols v3](https://github.com/ElectronicCats/CatSniffer/wiki/02.-Understanding-CatSniffer#compatible-protocols-v3)
+  * [Compatible Software v3](https://github.com/ElectronicCats/CatSniffer/wiki/02.-Understanding-CatSniffer#compatible-software-v3)
+  * [Board's Anatomy](https://github.com/ElectronicCats/CatSniffer/wiki/02.-Understanding-CatSniffer#boards-anatomy)
+  * [Bootloader Mode](https://github.com/ElectronicCats/CatSniffer/wiki/02.-Understanding-CatSniffer#bootloader-mode)
+    * [CC1352](https://github.com/ElectronicCats/CatSniffer/wiki/02.-Understanding-CatSniffer#cc1352)
+    * [RP2040](https://github.com/ElectronicCats/CatSniffer/wiki/02.-Understanding-CatSniffer#rp2040)
 
 * [**First Steps with MagSpoof V3**](https://github.com/ElectronicCats/magspoof/wiki/4.-First-Steps-with-MagSpoof-V3)
   * [Installing Arduino IDE](https://github.com/ElectronicCats/magspoof/wiki/4.-First-Steps-with-MagSpoof-V3#installing-arduino-ide)
