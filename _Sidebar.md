@@ -32,9 +32,19 @@
     * [CC1352](https://github.com/ElectronicCats/CatSniffer/wiki/02.-Understanding-CatSniffer#cc1352)
     * [RP2040](https://github.com/ElectronicCats/CatSniffer/wiki/02.-Understanding-CatSniffer#rp2040)
 
-* [**First Steps with MagSpoof V3**](https://github.com/ElectronicCats/magspoof/wiki/4.-First-Steps-with-MagSpoof-V3)
-  * [Installing Arduino IDE](https://github.com/ElectronicCats/magspoof/wiki/4.-First-Steps-with-MagSpoof-V3#installing-arduino-ide)
-  * [Installing Electronic Cats Boards Core](https://github.com/ElectronicCats/magspoof/wiki/4.-First-Steps-with-MagSpoof-V3#installing-electronic-cats-boards-core)
+* [**Firmwares V3.X**](https://github.com/ElectronicCats/CatSniffer/wiki/03.-Firmwares-V3.X)
+  * [RP2040](https://github.com/ElectronicCats/CatSniffer/wiki/03.-Firmwares-V3.X#rp2040)
+    * [SerialPassthroughwithboot](https://github.com/ElectronicCats/CatSniffer/wiki/03.-Firmwares-V3.X#1--serialpassthroughwithboot)  
+    * [catSniffer_LoRa](https://github.com/ElectronicCats/CatSniffer/wiki/03.-Firmwares-V3.X#1--catsniffer_lora)
+  * [CC1352P7](https://github.com/ElectronicCats/CatSniffer/wiki/03.-Firmwares-V3.X#cc1352p7)
+    * [Sniffle_CC1352P_7](https://github.com/ElectronicCats/CatSniffer/wiki/03.-Firmwares-V3.X#sniffle_cc1352p_7)
+    * [airtag_scanner_CC1352P_7](https://github.com/ElectronicCats/CatSniffer/wiki/03.-Firmwares-V3.X#airtag_scanner_cc1352p_7)
+    * [airtag_spoofer_CC1352P_7](https://github.com/ElectronicCats/CatSniffer/wiki/03.-Firmwares-V3.X#airtag_spoofer_cc1352p_7)
+    * [sniffer_fw_cc1252P_7](https://github.com/ElectronicCats/CatSniffer/wiki/03.-Firmwares-V3.X#sniffer_fw_cc1252p_7)
+
+
+
+* [**Firmwares V1.X & V2.X**](https://github.com/ElectronicCats/CatSniffer/wiki/04.-Firmwares-V1.X-&-V2.X)
   * [Bootloader mode](https://github.com/ElectronicCats/magspoof/wiki/4.-First-Steps-with-MagSpoof-V3#bootloader-mode)
  
 * [**First Steps with MagSpoof V4**](https://github.com/ElectronicCats/magspoof/wiki/5.-First-Steps-with-MagSpoof-V4)
