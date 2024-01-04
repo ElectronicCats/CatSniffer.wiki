@@ -108,3 +108,11 @@
 
 
 * [**FAQs**](https://github.com/ElectronicCats/CatSniffer/wiki/FAQ)
+  * [What is the CatSniffer?](https://github.com/ElectronicCats/CatSniffer/wiki/FAQ#what-is-the-catsniffer)
+  * [What is the CatSniffer?](https://github.com/ElectronicCats/CatSniffer/wiki/FAQ#what-is-the-catsniffer)
+
+  * [What is the CatSniffer?](https://github.com/ElectronicCats/CatSniffer/wiki/FAQ#what-is-the-catsniffer)
+
+  * [What is the CatSniffer?](https://github.com/ElectronicCats/CatSniffer/wiki/FAQ#what-is-the-catsniffer)
+
+  * [What is the CatSniffer?](https://github.com/ElectronicCats/CatSniffer/wiki/FAQ#what-is-the-catsniffer)
