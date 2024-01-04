@@ -78,9 +78,6 @@
     * [Using Sniffle with Wireshark](https://github.com/ElectronicCats/CatSniffer/wiki/06.-Supported-Software#using-sniffle-with-wireshark)
   * [Ubiqua Protocol Analyzer](https://github.com/ElectronicCats/CatSniffer/wiki/06.-Supported-Software#ubiqua-protocol-analyzer)
 
-
-
-
 * [**Examples**](https://github.com/ElectronicCats/CatSniffer/wiki/07.-Examples)
   * [TI's SmartRf Packet Sniffer 2 + Wireshark](https://github.com/ElectronicCats/CatSniffer/wiki/07.-Examples#tis-smartrf-packet-sniffer-2--wireshark)
   * [Sniffle in Console](https://github.com/ElectronicCats/CatSniffer/wiki/07.-Examples#sniffle-in-console)
@@ -89,8 +86,19 @@
 
 * [**IoT protocols**](https://github.com/ElectronicCats/CatSniffer/wiki/08.-IoT-protocols)
 
+
+
 * [**Useful Links**](https://github.com/ElectronicCats/CatSniffer/wiki/09.-Useful-Links)
 
+
+
 * [**Restore CC1352**](https://github.com/ElectronicCats/CatSniffer/wiki/10.-Restore-CC1352)
+  * [Restore the CC1352 firmware with J Link](https://github.com/ElectronicCats/CatSniffer/wiki/10.-Restore-CC1352#restore-the-cc1352-firmware-with-j-link)
+    * [Materials](https://github.com/ElectronicCats/CatSniffer/wiki/10.-Restore-CC1352#materials)
+    * [Procedure](https://github.com/ElectronicCats/CatSniffer/wiki/10.-Restore-CC1352#procedure)
+  * [Restore CatSniffer V3 with RP2040 with RaspberryPico](https://github.com/ElectronicCats/CatSniffer/wiki/10.-Restore-CC1352#restore-catsniffer-v3-with-rp2040-with-raspberrypico)
+    * [Materials](https://github.com/ElectronicCats/CatSniffer/wiki/10.-Restore-CC1352#materials-1)
+    * [Procedure](https://github.com/ElectronicCats/CatSniffer/wiki/10.-Restore-CC1352#procedure-1)
+
 
 * [**FAQs**](https://github.com/ElectronicCats/CatSniffer/wiki/FAQ)
