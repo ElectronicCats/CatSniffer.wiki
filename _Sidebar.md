@@ -109,10 +109,14 @@
 
 * [**FAQs**](https://github.com/ElectronicCats/CatSniffer/wiki/FAQ)
   * [What is the CatSniffer?](https://github.com/ElectronicCats/CatSniffer/wiki/FAQ#what-is-the-catsniffer)
-  * [What is the CatSniffer?](https://github.com/ElectronicCats/CatSniffer/wiki/FAQ#what-is-the-catsniffer)
-
-  * [What is the CatSniffer?](https://github.com/ElectronicCats/CatSniffer/wiki/FAQ#what-is-the-catsniffer)
-
-  * [What is the CatSniffer?](https://github.com/ElectronicCats/CatSniffer/wiki/FAQ#what-is-the-catsniffer)
-
-  * [What is the CatSniffer?](https://github.com/ElectronicCats/CatSniffer/wiki/FAQ#what-is-the-catsniffer)
+  * [How can I use CatSniffer?](https://github.com/ElectronicCats/CatSniffer/wiki/FAQ#how-can-i-use-catsniffer)
+  * [What are the features of the CatSniffer?](https://github.com/ElectronicCats/CatSniffer/wiki/FAQ#what-are-the-features-of-the-catsniffer)
+  * [What can I do with the CatSniffer?](https://github.com/ElectronicCats/CatSniffer/wiki/FAQ#what-can-i-do-with-the-catsniffer)
+  * [What IoT protocols are supported by CatSniffer?](https://github.com/ElectronicCats/CatSniffer/wiki/FAQ#what-iot-protocols-are-supported-by-catsniffer)
+  * [How can I restore the CC1352 firmware on CatSniffer?](https://github.com/ElectronicCats/CatSniffer/wiki/FAQ#how-can-i-restore-the-cc1352-firmware-on-catsniffer)
+  * [How can I restore CC1352 firmware with RP2040 for CatSniffer V3?](https://github.com/ElectronicCats/CatSniffer/wiki/FAQ#how-can-i-restore-cc1352-firmware-with-rp2040-for-catsniffer-v3)
+  * [ERROR: Timeout waiting for ACK/NACK after Synch (0x55 0x55)](https://github.com/ElectronicCats/CatSniffer/wiki/FAQ#error-timeout-waiting-for-acknack-after-synch-0x55-0x55)
+  * [What if SmartRF Packet Sniffer 2 doesn't detect my board?](https://github.com/ElectronicCats/CatSniffer/wiki/FAQ#what-if-smartrf-packet-sniffer-2-doesnt-detect-my-board)
+  * [Why I got the error: unistd.h no such file or directory?](https://github.com/ElectronicCats/CatSniffer/wiki/FAQ#why-i-got-the-error-unistdh-no-such-file-or-directory)
+  * [Why CatSniffer can not connect with Zigbee2MQTT?](https://github.com/ElectronicCats/CatSniffer/wiki/FAQ#why-catsniffer-can-not-connect-with-zigbee2mqtt)
+  * [What does this button do?](https://github.com/ElectronicCats/CatSniffer/wiki/FAQ#what-does-this-button-do)
