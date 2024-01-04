@@ -65,6 +65,21 @@
   * [Recover your board](https://github.com/ElectronicCats/CatSniffer/wiki/05.-Upload-Firmware#recover-your-board)
 
 * [**Supported Software**](https://github.com/ElectronicCats/CatSniffer/wiki/06.-Supported-Software)
+  * [Smart RF Packet Sniffer 2](https://github.com/ElectronicCats/CatSniffer/wiki/06.-Supported-Software#smart-rf-packet-sniffer-2)
+    * [Download & installation](https://github.com/ElectronicCats/CatSniffer/wiki/06.-Supported-Software#download---installation)
+    * [Using SmartRF Packet Sniffer 2](https://github.com/ElectronicCats/CatSniffer/wiki/06.-Supported-Software#using-smartrf-packet-sniffer-2)
+  * [Wireshark](https://github.com/ElectronicCats/CatSniffer/wiki/06.-Supported-Software#wireshark)
+    * [Download and Install](https://github.com/ElectronicCats/CatSniffer/wiki/06.-Supported-Software#download-and-install)
+    * [Using Wireshark with SmartRF Packet Sniffer 2](https://github.com/ElectronicCats/CatSniffer/wiki/06.-Supported-Software#using-wireshark-with-smartrf-packet-sniffer-2)
+  * [pycatsniffer tool (BETA)](https://github.com/ElectronicCats/CatSniffer/wiki/06.-Supported-Software#pycatsniffer-tool-beta) 
+    * [Using pycatsniffer.py](https://github.com/ElectronicCats/CatSniffer/wiki/06.-Supported-Software#using-pycatsnifferpy)
+  * [Sniffle](https://github.com/ElectronicCats/CatSniffer/wiki/06.-Supported-Software#sniffle)
+    * [Using Sniffle](https://github.com/ElectronicCats/CatSniffer/wiki/06.-Supported-Software#using-sniffle)
+    * [Using Sniffle with Wireshark](https://github.com/ElectronicCats/CatSniffer/wiki/06.-Supported-Software#using-sniffle-with-wireshark)
+  * [Ubiqua Protocol Analyzer](https://github.com/ElectronicCats/CatSniffer/wiki/06.-Supported-Software#ubiqua-protocol-analyzer)
+
+
+
 
 * [**Examples**](https://github.com/ElectronicCats/CatSniffer/wiki/07.-Examples)
   * [TI's SmartRf Packet Sniffer 2 + Wireshark](https://github.com/ElectronicCats/CatSniffer/wiki/07.-Examples#tis-smartrf-packet-sniffer-2--wireshark)
