@@ -85,12 +85,18 @@
   * [Pycatsniffer](https://github.com/ElectronicCats/CatSniffer/wiki/07.-Examples#pycatsniffer)
 
 * [**IoT protocols**](https://github.com/ElectronicCats/CatSniffer/wiki/08.-IoT-protocols)
-
+  * [Sub-Ghz](https://github.com/ElectronicCats/CatSniffer/wiki/08.-IoT-protocols#sub-ghz)
+  * [LoRa/LoRaWAN](https://github.com/ElectronicCats/CatSniffer/wiki/08.-IoT-protocols#loralorawan)
+  * [Zigbee](https://github.com/ElectronicCats/CatSniffer/wiki/08.-IoT-protocols#zigbee)
+  * [Thread](https://github.com/ElectronicCats/CatSniffer/wiki/08.-IoT-protocols#thread)
+  * [mioty](https://github.com/ElectronicCats/CatSniffer/wiki/08.-IoT-protocols#mioty)
+  * [Wi SUN](https://github.com/ElectronicCats/CatSniffer/wiki/08.-IoT-protocols#wi-sun)
+  * [Amazon sidewalk](https://github.com/ElectronicCats/CatSniffer/wiki/08.-IoT-protocols#amazon-sidewalk)
+  * [6LoWPAN](https://github.com/ElectronicCats/CatSniffer/wiki/08.-IoT-protocols#6lowpan)
+  * [IEEE 802.15.4g](https://github.com/ElectronicCats/CatSniffer/wiki/08.-IoT-protocols#ieee-802154g)
 
 
 * [**Useful Links**](https://github.com/ElectronicCats/CatSniffer/wiki/09.-Useful-Links)
-
-
 
 * [**Restore CC1352**](https://github.com/ElectronicCats/CatSniffer/wiki/10.-Restore-CC1352)
   * [Restore the CC1352 firmware with J Link](https://github.com/ElectronicCats/CatSniffer/wiki/10.-Restore-CC1352#restore-the-cc1352-firmware-with-j-link)
