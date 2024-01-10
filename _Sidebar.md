@@ -120,3 +120,6 @@
   * [Why I got the error: unistd.h no such file or directory?](https://github.com/ElectronicCats/CatSniffer/wiki/FAQ#why-i-got-the-error-unistdh-no-such-file-or-directory)
   * [Why CatSniffer can not connect with Zigbee2MQTT?](https://github.com/ElectronicCats/CatSniffer/wiki/FAQ#why-catsniffer-can-not-connect-with-zigbee2mqtt)
   * [What does this button do?](https://github.com/ElectronicCats/CatSniffer/wiki/FAQ#what-does-this-button-do)
+
+* [**Attacks on radio IoT protocols**](https://github.com/ElectronicCats/CatSniffer/wiki/Attacks-on-IoT-radio-protocols)
+* [**Additional References**](https://github.com/ElectronicCats/CatSniffer/wiki/CatSniffer-Additional-References)
