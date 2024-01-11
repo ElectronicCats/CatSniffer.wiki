@@ -12,6 +12,8 @@ CatSniffer requires two main steps: loading firmware to your board and running p
 4. Configure the software to specify the protocol, frequency band, and other settings.
 5. Start capturing packets.
 
+See this video about [Getting Started with the CatSniffer 3.x](https://www.youtube.com/watch?v=w9ho8y2_v0Q)
+
 ### What are the features of the CatSniffer?
 
 The CatSniffer has a number of features that make it ideal for IoT hacking and wireless security research, including:
