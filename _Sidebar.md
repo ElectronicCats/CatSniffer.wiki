@@ -56,13 +56,13 @@
   * [Creating your own firmware](https://github.com/ElectronicCats/CatSniffer/wiki/04.-Firmwares-V1.X-&-V2.X#creating-your-own-firmware-creating-your-own-hex-files)
 
 
-* [**Upload Firmware**](https://github.com/ElectronicCats/CatSniffer/wiki/05.-Upload-Firmware)
-  * [RP2040 & SAMD21](https://github.com/ElectronicCats/CatSniffer/wiki/05.-Upload-Firmware#rp2040--samd21)
-    * [.UF2 Recommended for RP2040](https://github.com/ElectronicCats/CatSniffer/wiki/05.-Upload-Firmware#uf2-recommended-for-rp2040)
-    * [Arduino IDE & SAMD21](https://github.com/ElectronicCats/CatSniffer/wiki/05.-Upload-Firmware#arduino-ide---samd21)
-  * [CC1352P7/P1/R1](https://github.com/ElectronicCats/CatSniffer/wiki/05.-Upload-Firmware#cc1352p7p1r1)
-    * [Python tool (cc2538-bsl.py)](https://github.com/ElectronicCats/CatSniffer/wiki/05.-Upload-Firmware#python-tool-cc2538-bslpy)
-  * [Recover your board](https://github.com/ElectronicCats/CatSniffer/wiki/05.-Upload-Firmware#recover-your-board)
+* [**Upload Firmware**](https://github.com/ElectronicCats/CatSniffer/wiki/05.-Uploading-Firmware)
+  * [RP2040 & SAMD21](https://github.com/ElectronicCats/CatSniffer/wiki/05.-Uploading-Firmware#rp2040--samd21)
+    * [.UF2 Recommended for RP2040](https://github.com/ElectronicCats/CatSniffer/wiki/05.-Uploading-Firmware#uf2-recommended-for-rp2040)
+    * [Arduino IDE & SAMD21](https://github.com/ElectronicCats/CatSniffer/wiki/05.-Uploading-Firmware#arduino-ide---samd21)
+  * [CC1352P7/P1/R1](https://github.com/ElectronicCats/CatSniffer/wiki/05.-Uploading-Firmware#cc1352p7p1r1)
+    * [Python tool (cc2538-bsl.py)](https://github.com/ElectronicCats/CatSniffer/wiki/05.-Uploading-Firmware#python-tool-cc2538-bslpy)
+  * [Recover your board](https://github.com/ElectronicCats/CatSniffer/wiki/05.-Uploading-Firmware#recover-your-board)
 
 * [**Supported Software**](https://github.com/ElectronicCats/CatSniffer/wiki/06.-Supported-Software)
   * [Smart RF Packet Sniffer 2](https://github.com/ElectronicCats/CatSniffer/wiki/06.-Supported-Software#smart-rf-packet-sniffer-2)
