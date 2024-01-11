@@ -56,7 +56,7 @@
   * [Creating your own firmware](https://github.com/ElectronicCats/CatSniffer/wiki/04.-Firmwares-V1.X-&-V2.X#creating-your-own-firmware-creating-your-own-hex-files)
 
 
-* [**Upload Firmware**](https://github.com/ElectronicCats/CatSniffer/wiki/05.-Uploading-Firmware)
+* [**Uploading Firmware**](https://github.com/ElectronicCats/CatSniffer/wiki/05.-Uploading-Firmware)
   * [RP2040 & SAMD21](https://github.com/ElectronicCats/CatSniffer/wiki/05.-Uploading-Firmware#rp2040--samd21)
     * [.UF2 Recommended for RP2040](https://github.com/ElectronicCats/CatSniffer/wiki/05.-Uploading-Firmware#uf2-recommended-for-rp2040)
     * [Arduino IDE & SAMD21](https://github.com/ElectronicCats/CatSniffer/wiki/05.-Uploading-Firmware#arduino-ide---samd21)
