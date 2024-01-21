@@ -62,6 +62,7 @@
     * [Arduino IDE & SAMD21](https://github.com/ElectronicCats/CatSniffer/wiki/05.-Uploading-Firmware#arduino-ide---samd21)
   * [CC1352P7/P1/R1](https://github.com/ElectronicCats/CatSniffer/wiki/05.-Uploading-Firmware#cc1352p7p1r1)
     * [Python tool (cc2538-bsl.py)](https://github.com/ElectronicCats/CatSniffer/wiki/05.-Uploading-Firmware#python-tool-cc2538-bslpy)
+    * [Catnip Uploader](https://github.com/ElectronicCats/CatSniffer/wiki/05.-Uploading-Firmware#catnip-uploader-tool-catnip_uploaderpy)
   * [Recover your board](https://github.com/ElectronicCats/CatSniffer/wiki/05.-Uploading-Firmware#recover-your-board)
 
 * [**Supported Software**](https://github.com/ElectronicCats/CatSniffer/wiki/06.-Supported-Software)
@@ -71,7 +72,7 @@
   * [Wireshark](https://github.com/ElectronicCats/CatSniffer/wiki/06.-Supported-Software#wireshark)
     * [Download and Install](https://github.com/ElectronicCats/CatSniffer/wiki/06.-Supported-Software#download-and-install)
     * [Using Wireshark with SmartRF Packet Sniffer 2](https://github.com/ElectronicCats/CatSniffer/wiki/06.-Supported-Software#using-wireshark-with-smartrf-packet-sniffer-2)
-  * [pycatsniffer tool (BETA)](https://github.com/ElectronicCats/CatSniffer/wiki/06.-Supported-Software#pycatsniffer-tool-beta) 
+  * [PyCatsniffer tool](https://github.com/ElectronicCats/CatSniffer/wiki/06.-Supported-Software#pycatsniffer-tool) 
     * [Using pycatsniffer.py](https://github.com/ElectronicCats/CatSniffer/wiki/06.-Supported-Software#using-pycatsnifferpy)
   * [Sniffle](https://github.com/ElectronicCats/CatSniffer/wiki/06.-Supported-Software#sniffle)
     * [Using Sniffle](https://github.com/ElectronicCats/CatSniffer/wiki/06.-Supported-Software#using-sniffle)
