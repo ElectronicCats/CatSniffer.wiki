@@ -67,7 +67,7 @@ Many causes could be the responsible, here are some solutions:
 
 2. Be sure that the COM number it's the correct, if not then check on **Device Manager** and correct the port slected. 
 
-3. Verify that the firmware _Serial Passthrough_ were correct uploaded, if not then upload it again (See [Serial Passthought ](https://github.com/ElectronicCats/CatSniffer/wiki/4.-Examples#serial-passthrough)).
+3. Verify that the firmware _Serial Passthrough_ was correct uploaded, if not then upload it again (See [Serial Passthought ](https://github.com/ElectronicCats/CatSniffer-Firmware/releases).
 
 4. Check that the **Baudrate** value of CatSniffer and SmartRF Sniffer are the same and if not, follow the next steps:
 
@@ -101,7 +101,7 @@ This problem could exist for differents causes, here are some posible solutions:
 
 * Verify that CatSniffer has the right COM number in _configuration.yaml_. If the COM number is wrong then change it by checking this value on **Device Manager**
 
-* Confirm that CC1352 chip has been flashed with _CC1352P2_CC2652P_launchpad_coordinator_20210120.hex_ file. If it is not the case, flash the chip using the [Flashing CC1352](https://github.com/ElectronicCats/CatSniffer/wiki/Flashing-CC1352) section.
+* Confirm that CC1352 chip has been flashed with _CC1352P2_CC2652P_launchpad_coordinator_20210120.hex_ file. If it is not the case, flash the chip using the [Flashing CC1352](https://github.com/ElectronicCats/CatSniffer/wiki/05.-Uploading-Firmware#cc1352p7p1r1) section.
 
 
 ### What does this button do?
