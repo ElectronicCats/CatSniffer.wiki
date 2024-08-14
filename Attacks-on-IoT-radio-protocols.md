@@ -5,8 +5,8 @@ This page intends to document the analysis techniques and attacks applicable to 
 ## LoRa/LoRaWAN
 
 - [Bit flipping](https://ieeexplore.ieee.org/document/7899554)
-- [DoS in ABP mode](https://ieeexplore.ieee.org/document/8366983/authors#authors)
-- [ACK Spoofing](https://ieeexplore.ieee.org/document/8366983/authors#authors)
+- [DoS in ABP mode](https://ieeexplore.ieee.org/document/8366983)
+- [ACK Spoofing](https://ieeexplore.ieee.org/document/8366983)
 - [LoRa Class B Attacks](https://arxiv.org/pdf/2005.11555.pdf)
 
 
