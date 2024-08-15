@@ -67,7 +67,7 @@ Many causes could be the responsible, here are some solutions:
 
 2. Be sure that the COM number it's the correct, if not then check on **Device Manager** and correct the port slected. 
 
-3. Verify that the firmware _Serial Passthrough_ was correct uploaded, if not then upload it again (See [Serial Passthought ](https://github.com/ElectronicCats/CatSniffer-Firmware/releases).
+3. Verify that the firmware _Serial Passthrough_ was correct uploaded, if not then upload it again (See [Serial Passthought](https://github.com/ElectronicCats/CatSniffer-Firmware/releases)).
 
 4. Check that the **Baudrate** value of CatSniffer and SmartRF Sniffer are the same and if not, follow the next steps:
 
