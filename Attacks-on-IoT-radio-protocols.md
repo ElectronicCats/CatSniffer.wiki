@@ -30,7 +30,6 @@ This page intends to document the analysis techniques and attacks applicable to 
 - Fuzzing handler values
 
 ## Zigbee
-- [ZigBee vulnerabilities in Xiaomi devices](https://www.opencve.io/cve?vendor=mi&product=dgnwg03lm)
 - [Security attacks to ZigBee technology and their
 practical realization](http://www.cic.ipn.mx/~pescamilla/MS/papers_2014/DurechandFranekova2014.pdf)
 
