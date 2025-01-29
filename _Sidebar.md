@@ -66,14 +66,20 @@
   * [Recover your board](https://github.com/ElectronicCats/CatSniffer/wiki/05.-Uploading-Firmware#recover-your-board)
 
 * [**Supported Software**](https://github.com/ElectronicCats/CatSniffer/wiki/06.-Supported-Software)
+  * [PyCatsniffer tool](https://github.com/ElectronicCats/CatSniffer/wiki/06.-Supported-Software#pycatsniffer-tool) 
+    * [Features](https://github.com/ElectronicCats/CatSniffer/wiki/06.-Supported-Software#features)
+    * [Getting Starter](https://github.com/ElectronicCats/CatSniffer/wiki/06.-Supported-Software#getting-starter)
+      * [Requirements](https://github.com/ElectronicCats/CatSniffer/wiki/06.-Supported-Software#requirements)
+      * [Setting up the Environment](https://github.com/ElectronicCats/CatSniffer/wiki/06.-Supported-Software#setting-up-the-environment)
+    * [Available Commands](https://github.com/ElectronicCats/CatSniffer/wiki/06.-Supported-Software#available-commands)
+       
+
   * [Smart RF Packet Sniffer 2](https://github.com/ElectronicCats/CatSniffer/wiki/06.-Supported-Software#smart-rf-packet-sniffer-2)
     * [Download & installation](https://github.com/ElectronicCats/CatSniffer/wiki/06.-Supported-Software#download---installation)
     * [Using SmartRF Packet Sniffer 2](https://github.com/ElectronicCats/CatSniffer/wiki/06.-Supported-Software#using-smartrf-packet-sniffer-2)
   * [Wireshark](https://github.com/ElectronicCats/CatSniffer/wiki/06.-Supported-Software#wireshark)
     * [Download and Install](https://github.com/ElectronicCats/CatSniffer/wiki/06.-Supported-Software#download-and-install)
     * [Using Wireshark with SmartRF Packet Sniffer 2](https://github.com/ElectronicCats/CatSniffer/wiki/06.-Supported-Software#using-wireshark-with-smartrf-packet-sniffer-2)
-  * [PyCatsniffer tool](https://github.com/ElectronicCats/CatSniffer/wiki/06.-Supported-Software#pycatsniffer-tool) 
-    * [Using pycatsniffer.py](https://github.com/ElectronicCats/CatSniffer/wiki/06.-Supported-Software#using-pycatsnifferpy)
   * [Sniffle](https://github.com/ElectronicCats/CatSniffer/wiki/06.-Supported-Software#sniffle)
     * [Using Sniffle](https://github.com/ElectronicCats/CatSniffer/wiki/06.-Supported-Software#using-sniffle)
     * [Using Sniffle with Wireshark](https://github.com/ElectronicCats/CatSniffer/wiki/06.-Supported-Software#using-sniffle-with-wireshark)
