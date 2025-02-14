@@ -56,9 +56,12 @@ This method is available for CatSniffer V3.x and newer. It only deletes the curr
 
 ### ERROR: Timeout waiting for ACK/NACK after `Synch (0x55 0x55)`
 
-If you see this error when trying to load the python code, it means that your board is not in the bootloader.
+If you see this error when trying to load the python code, it means that your board is not in the bootloader. Catnip Tool should get your board into bootloader mode automatically. If you still encounter this error using Catnip, just restart your board.
 
-![imagen](https://github.com/ElectronicCats/CatSniffer/assets/40640735/33bb7301-924e-49fa-b779-02202234578f)
+<p align="center">
+ <img src="https://github.com/ElectronicCats/CatSniffer/assets/40640735/33bb7301-924e-49fa-b779-02202234578f">
+ <br><i>Python Tool CC2538-bsl.py Error</i></br>
+</p>
 
 ### What if SmartRF Packet Sniffer 2 doesn't detect my board?
 Many causes could be the responsible, here are some solutions:
@@ -73,25 +76,40 @@ Many causes could be the responsible, here are some solutions:
 
 * On SmartRF Sniffer, go to _Options > Serial Port Settings_.
 
-[[/assets/foto64.jpg]]
+<p align="center">
+ <img src="https://github.com/user-attachments/assets/5418432d-7205-401c-862b-1dcb22695c93">
+ <br><i>Smart RF Options</i></br>
+</p>
 
 * In the option **Baud** with the select box put the value that your CatSniffer has, in this case is **921600**.
 
-[[/assets/foto65.jpg]]
+<p align="center">
+ <img src="https://github.com/user-attachments/assets/6552fbc5-0d95-4aed-bfaf-55fa50569a04">
+ <br><i>Serial Port Settings Window</i></br>
+</p>
 
 * The software will scan again and detect the board. In this way **baud** value it's the same on CatSniifer and SmartRF Sniffer.
 
-[[/assets/foto66.jpg]]
+<p align="center">
+ <img src="https://github.com/user-attachments/assets/480d32ee-2b5d-4715-808c-75f78f6c819f">
+ <br><i>Smart RF Scanning For Devices</i></br>
+</p>
 
 ### Why I got the error: _unistd.h no such file or directory_?
 
 The cause of this error is that this file is for Linux OS, when you used Windows OS the system can not find this file and that's why this error appears. So don't worry, Zigbee2MQTT will work fine.
 
-[[/assets/foto67.jpg]]
+<p align="center">
+<img src="https://github.com/user-attachments/assets/4ee6906f-cc3d-4b94-9528-62e8eeb180bc">
+<br><i>Error:  unistd.h no such file or directory</i></br>
+</p>
 
 ### Why CatSniffer can not connect with Zigbee2MQTT?
 
-[[/assets/foto68.jpg]]
+<p align="center">
+ <img src="https://github.com/user-attachments/assets/7aab509f-6baf-4b8a-88d4-204a30c83407">
+ <br><i>CatSniffer Zigbee2MQTT Connection Error</i></br>
+</p>
 
 This problem could exist for differents causes, here are some posible solutions:
 
@@ -106,5 +124,7 @@ This problem could exist for differents causes, here are some posible solutions:
 
 ### What does this button do?
 
-![CatSniffer-Bottons-01](https://user-images.githubusercontent.com/40640735/217364175-6e3af8df-e6b4-4fcd-9515-09ff02639f64.jpg)
-
+<p align="center">
+ <img src="https://github.com/ElectronicCats/CatSniffer/assets/139595394/3306c400-22ab-4c4b-b6fd-c26df9aac00a">
+ <br><i>CatSniffer v3 Board Anatomy</i></br>
+</p>
