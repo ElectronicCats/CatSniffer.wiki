@@ -113,12 +113,10 @@
 * [**Restore CC1352**](https://github.com/ElectronicCats/CatSniffer/wiki/10.-Restore-CC1352)
   * [Restore CatSniffer V3 with RP2040 with RaspberryPico](https://github.com/ElectronicCats/CatSniffer/wiki/10.-Restore-CC1352#restore-catsniffer-v3-with-rp2040-with-raspberrypico)
     * [Materials](https://github.com/ElectronicCats/CatSniffer/wiki/10.-Restore-CC1352#materials-1)
-    * [Procedure](https://github.com/ElectronicCats/CatSniffer/wiki/10.-Restore-CC1352#procedure-1
+    * [Procedure](https://github.com/ElectronicCats/CatSniffer/wiki/10.-Restore-CC1352#procedure-1)
   * [Restore the CC1352 firmware with J Link](https://github.com/ElectronicCats/CatSniffer/wiki/10.-Restore-CC1352#restore-the-cc1352-firmware-with-j-link)
     * [Materials](https://github.com/ElectronicCats/CatSniffer/wiki/10.-Restore-CC1352#materials)
     * [Procedure](https://github.com/ElectronicCats/CatSniffer/wiki/10.-Restore-CC1352#procedure)
-)
-
 
 * [**FAQs**](https://github.com/ElectronicCats/CatSniffer/wiki/FAQ)
   * [What is the CatSniffer?](https://github.com/ElectronicCats/CatSniffer/wiki/FAQ#what-is-the-catsniffer)
