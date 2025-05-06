@@ -2,17 +2,17 @@
     <img src="https://github.com/ElectronicCats/CayenneLPP/assets/107638696/7b9770c8-291a-43e6-b48e-32f049da0ec4" width=100%>
 </p>
 
--  Home     
--  What is CatSniffer?  
-   - Overview
-   - Disclaimer
-   - Board Anatomy   
-   - Block diagrams  
-   - Technologies  
-   - Compatible Protocols  
-   - Compatible Software  
-   - Technical Specifications  
-   - Schematics (link)
+- [Home](https://github.com/ElectronicCats/CatSniffer/wiki)
+- [What is CatSniffer?](https://github.com/ElectronicCats/CatSniffer/wiki)
+   - [Overview](https://github.com/ElectronicCats/CatSniffer/wiki#overview)
+   - [Disclaimer](https://github.com/ElectronicCats/CatSniffer/wiki#disclaimer)
+   - [Board Anatomy](https://github.com/ElectronicCats/CatSniffer/wiki#board-anatomy)
+   - [Block Diagram](https://github.com/ElectronicCats/CatSniffer/wiki#block-diagram)  
+   - [Technologies](https://github.com/ElectronicCats/CatSniffer/wiki#technologies)  
+   - [Compatible Protocols](https://github.com/ElectronicCats/CatSniffer/wiki#compatible-protocols)  
+   - [Compatible Software](https://github.com/ElectronicCats/CatSniffer/wiki#compatible-software)  
+   - [Technical Specifications](https://github.com/ElectronicCats/CatSniffer/wiki#technical-specifications)  
+   - [Schematics](https://github.com/ElectronicCats/CatSniffer/wiki#schematics)
 - Firmware   
   - Firmware repository  
   - Bootloader Mode   
