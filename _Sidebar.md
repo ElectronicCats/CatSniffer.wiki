@@ -45,45 +45,27 @@
     - [AirTag Sniffing and Spoofing](https://github.com/ElectronicCats/CatSniffer/wiki/03.-Hands%E2%80%90On#airtag-sniffing-and-spoofing)  
     - [Embedded Sniffle Advertisement](https://github.com/ElectronicCats/CatSniffer/wiki/03.-Hands%E2%80%90On#embedded-sniffle-advertisement)
     - [Spoofing and Sniffing Drone ID with Sniffle](https://github.com/ElectronicCats/CatSniffer/wiki/03.-Hands%E2%80%90On#spoofing-and-sniffing-drone-id-with-sniffle)
-  - Zigbee  
-    - Sniffing Distributed ZigBee Networks with Pycatsniffer + Wireshark
-    - Analyze Channel Activity in Zigbee Networks with Cativity
-    - Map Zigbee Network Topology with Cativity
-  - Thread  
-    - Sniffing Thread Networks with Pycatsniffer + Wireshark  
-  - LoRa  
-    - Lora Sniffer
-    - LoRa CAD
-    - LoRa CLI  
-    - LoRa Freq     
-- Development Reference  
-  - Creating Your Own Firmware   
-  - How to setup OpenOCD and use RP2040 to debug in CatSniffer
-- Useful Links
-  - Attacks on radio IoT protocols  
-  - Additional References 
-- IoT protocols  
-  - SubGhz   
-  - LoRa/LoRaWAN  
-  - BLE
-  - Zigbee  
-  - Thread  
-  - mioty  
-  - Wi-SUN  
-  - Amazon sidewalk  
-  - 6LoWPAN
-  - IEEE 802.15.4g  
-- Restore CC1352  
-  - Restore CatSniffer with RP2040 using Raspberry Pico  
-  - Restore the CC1352 firmware with JLink  
-- FAQs   
-- Legacy Documentation (CatSniffer v1.x and v2.x)  
-  - Technologies  
-  - Protocols  
-  - Board Anatomy  
-  - Block Diagram  
-  - Technical Specifications  
-  - Available Firmware  
-  - Load Firmware  
-  - Compatible Software
+  - [Zigbee](https://github.com/ElectronicCats/CatSniffer/wiki/03.-Hands%E2%80%90On#zigbee)  
+    - [Sniffing Distributed ZigBee Networks with Pycatsniffer + Wireshark](https://github.com/ElectronicCats/CatSniffer/wiki/03.-Hands%E2%80%90On#sniffing-distributed-zigbee-networks-with-pycatsniffer--wireshark)
+    - [Analyze Channel Activity in Zigbee Networks with Cativity](https://github.com/ElectronicCats/CatSniffer/wiki/03.-Hands%E2%80%90On#analyze-channel-activity-in-zigbee-networks-with-cativity)
+    - [Map Zigbee Network Topology with Cativity](https://github.com/ElectronicCats/CatSniffer/wiki/03.-Hands%E2%80%90On#map-zigbee-network-topology-with-cativity)
+  - [Thread](https://github.com/ElectronicCats/CatSniffer/wiki/03.-Hands%E2%80%90On#thread)
+    - [Sniffing Thread Networks with Pycatsniffer + Wireshark](https://github.com/ElectronicCats/CatSniffer/wiki/03.-Hands%E2%80%90On#sniffing-thread-networks-with-pycatsniffer--wireshark)  
+  - [LoRa](https://github.com/ElectronicCats/CatSniffer/wiki/03.-Hands%E2%80%90On#lora)  
+    - [Lora Sniffer + Wireshark](https://github.com/ElectronicCats/CatSniffer/wiki/03.-Hands%E2%80%90On#lora-sniffer--wireshark)
+    - [LoRa CAD](https://github.com/ElectronicCats/CatSniffer/wiki/03.-Hands%E2%80%90On#lora-cad)
+    - [LoRa CLI](https://github.com/ElectronicCats/CatSniffer/wiki/03.-Hands%E2%80%90On#lora-cli)  
+    - [LoRa Freq](https://github.com/ElectronicCats/CatSniffer/wiki/03.-Hands%E2%80%90On#lora-freq)     
+- [Development Reference](https://github.com/ElectronicCats/CatSniffer/wiki/04.-Development-Reference)  
+  - [Creating Your Own Firmware](https://github.com/ElectronicCats/CatSniffer/wiki/04.-Development-Reference#creating-your-own-firmware)   
+  - [How to setup OpenOCD and use RP2040 to debug in CatSniffer](https://github.com/ElectronicCats/CatSniffer/wiki/04.-Development-Reference#how-to-setup-openocd-and-use-rp2040-to-debug-in-catsniffer)
+- [Useful Links](https://github.com/ElectronicCats/CatSniffer/wiki/05.-Useful-Links)
+  - [Attacks on radio IoT protocols](https://github.com/ElectronicCats/CatSniffer/wiki/05.-Useful-Links#attacks-on-iot-protocols)  
+  - [Additional References](https://github.com/ElectronicCats/CatSniffer/wiki/05.-Useful-Links#attacks-on-iot-protocols) 
+- [IoT protocols](https://github.com/ElectronicCats/CatSniffer/wiki/06.-IoT-Protocols)   
+- [Restore CC1352](https://github.com/ElectronicCats/CatSniffer/wiki/07.-Restore-CC1352)  
+  - [Restore CatSniffer with RP2040 using Raspberry Pico](https://github.com/ElectronicCats/CatSniffer/wiki/07.-Restore-CC1352#restore-catsniffer-with-rp2040-using-raspberry-pico)  
+  - [Restore the CC1352 firmware with JLink](https://github.com/ElectronicCats/CatSniffer/wiki/07.-Restore-CC1352#restore-the-cc1352-firmware-with-jlink)  
+- [FAQs](https://github.com/ElectronicCats/CatSniffer/wiki/08.-FAQs)
+- [Legacy Documentation (CatSniffer v1.x and v2.x)](https://github.com/ElectronicCats/CatSniffer/wiki/09.-Legacy-Documentation-(CatSniffer-V1.x-and-V2.x))
 
