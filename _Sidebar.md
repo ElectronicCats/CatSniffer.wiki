@@ -31,7 +31,7 @@
       - [Arduino IDE](https://github.com/ElectronicCats/CatSniffer/wiki/01.-Firmware#arduino-ide)  
     - [CC1352P7](https://github.com/ElectronicCats/CatSniffer/wiki/01.-Firmware#cc1352p7-1)  
       - [Catnip](https://github.com/ElectronicCats/CatSniffer/wiki/01.-Firmware#catnip)   
-- [Supported Softwares](https://github.com/ElectronicCats/CatSniffer/wiki/02.-Supported-Software)  
+- [Supported Software](https://github.com/ElectronicCats/CatSniffer/wiki/02.-Supported-Software)  
   - [Pycatsniffer](https://github.com/ElectronicCats/CatSniffer/wiki/02.-Supported-Software#pycatsniffer)  
   - [Sniffle](https://github.com/ElectronicCats/CatSniffer/wiki/02.-Supported-Software#sniffle)
   - [Cativity](https://github.com/ElectronicCats/CatSniffer/wiki/02.-Supported-Software#cativity)  
