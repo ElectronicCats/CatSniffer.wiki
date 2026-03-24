@@ -117,16 +117,16 @@ All schematics for the board can be found in the [hardware](https://github.com/E
 
 It is important to understand how to put each MCU in bootloader mode, since each one works differently.
 
-### CC1352P7
-
-<p align="center"> <img src="https://github.com/ElectronicCats/CatSniffer/assets/139595394/b327423f-958e-4eea-bf0c-5da9036036a7" width=90% /> <br><i>Bootloader Mode CC1352</i></br>
-</p>
-
-With the current version of Catnip Uploader, it is not necessary to put the board inthe  bootloader manually. The RP2040 will put the CC1352P7 in bootloader mode. 
-
 ### RP2040
 
 <p align="center"> <img src="https://github.com/ElectronicCats/CatSniffer/assets/139595394/a08f5724-6a78-49b3-b9c4-6663c470f057" width=90% /> <br><i>Bootloader Mode RP2040</i></br>
 </p>
 
-Having the RP2040 in bootloader mode is needed to load firmware using the `.UF2` method. Using the Arduino IDE, it might not be needed. 
+Having the RP2040 in bootloader mode is needed to load firmware using the `.UF2` method.
+
+### CC1352P7
+
+<p align="center"> <img src="https://github.com/ElectronicCats/CatSniffer/assets/139595394/b327423f-958e-4eea-bf0c-5da9036036a7" width=90% /> <br><i>Bootloader Mode CC1352</i></br>
+</p>
+
+With the current version of Catnip Uploader, it is not necessary to put the board in the bootloader manually. The RP2040 will put the CC1352P7 in bootloader mode. 
