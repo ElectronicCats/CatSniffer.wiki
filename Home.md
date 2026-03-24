@@ -26,8 +26,6 @@ flowchart LR
     B-- GPIOs ---E[RF Switch]
 ```
 
----
-
 ## Technologies
 
 CatSniffer can operate in 3 different technologies:
@@ -35,7 +33,7 @@ CatSniffer can operate in 3 different technologies:
 - Sub 1 GHz
 - 2.4 GHz
 
-## Compatible Protocols
+### Compatible Protocols
 
 Compatible Protocols:
 - Thread
@@ -52,7 +50,7 @@ Compatible Protocols:
 ## Compatible Software
 
 CatSniffer can work with a variety of first- and third-party software like
-- Catnip (Recommended)
+- [**Catnip**](https://github.com/ElectronicCats/CatSniffer/wiki/01.-Catnip) (Recommended)
 - PyCatSniffer
 - Catnip Uploader
 - Cativity
