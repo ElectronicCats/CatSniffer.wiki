@@ -17,7 +17,7 @@
 ---
 
 # Catnip
-## [**What is Catnip?**](https://github.com/ElectronicCats/CatSniffer/wiki/01.-Catnip#what-is-catnip)
+- [**What is Catnip?**](https://github.com/ElectronicCats/CatSniffer/wiki/01.-Catnip#what-is-catnip)
   - [What does Catnip contain?](https://github.com/ElectronicCats/CatSniffer/wiki/01.-Catnip#what-does-catnip-contain)
   - [Catnip features](https://github.com/ElectronicCats/CatSniffer/wiki/01.-Catnip#catnip-features)
 - [**Catnip Installation/Uninstallation Instructions**](https://github.com/ElectronicCats/CatSniffer/wiki/02.-Catnip-Installation%E2%80%90Uninstallation)
