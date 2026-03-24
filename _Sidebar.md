@@ -25,9 +25,6 @@
     - [Windows](https://github.com/ElectronicCats/CatSniffer/wiki/02.-Catnip-Installation%E2%80%90Uninstallation#windows)
     - [macOS](https://github.com/ElectronicCats/CatSniffer/wiki/02.-Catnip-Installation%E2%80%90Uninstallation#macos)
     - [Linux](https://github.com/ElectronicCats/CatSniffer/wiki/02.-Catnip-Installation%E2%80%90Uninstallation#linux)
-      - [Ubuntu](https://github.com/ElectronicCats/CatSniffer/wiki/02.-Catnip-Installation%E2%80%90Uninstallation#debianubuntu-deb)
-      - [ArchLinux](https://github.com/ElectronicCats/CatSniffer/wiki/02.-Catnip-Installation%E2%80%90Uninstallation#arch-linux-pkgtarzst)
-      - [Install from Source](https://github.com/ElectronicCats/CatSniffer/wiki/02.-Catnip-Installation%E2%80%90Uninstallation#install-from-source-all-linux-distributions)
     - **Extra functions**
       - [Shell Completion](https://github.com/ElectronicCats/CatSniffer/wiki/02.-Catnip-Installation%E2%80%90Uninstallation#shell-completion-macos-and-linux-systems)
       - [VHCI Bridge](https://github.com/ElectronicCats/CatSniffer/wiki/02.-Catnip-Installation%E2%80%90Uninstallation#vhci-bridge-linux-only)
