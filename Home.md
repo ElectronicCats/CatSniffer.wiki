@@ -2,19 +2,17 @@
 
 CatSniffer (😼) is an innovative, multiprotocol, multiband circuit board for sniffing, communicating, and attacking IoT (Internet of Things) devices. It was designed as a highly portable USB stick that integrates TI CC1352, Semtech SX1262, and Microchip SAMD21E17 (V1.x and V2.x)/RP2040 (V3.x). This board is a Swiss Army knife for IoT security researchers, developers, and enthusiasts. It's highly versatile and compatible with a wide array of software.
 
-# Disclaimer
-
 > [!WARNING] 
 > CatSniffer is a wireless penetration testing tool intended solely for authorized security audits where applicable laws and regulations permit such usage. Before using this tool, it is essential to ensure compliance with all relevant legal requirements and obtain appropriate permissions from the relevant authorities. Electronic Cats/PWNLab holds no responsibility for any unauthorized tool use or resulting damages.
 
-# Board Anatomy
+## Board Anatomy
 
 <p align="center">
   <img src="https://github.com/ElectronicCats/CatSniffer/assets/139595394/3306c400-22ab-4c4b-b6fd-c26df9aac00a">
   <br><i>CatSniffer V3 Anatomy </i></br>
 </p>
 
-# Block Diagram
+## Block Diagram
 
 ```mermaid
 ---
@@ -30,14 +28,14 @@ flowchart LR
 
 ---
 
-# Technologies
+## Technologies
 
 CatSniffer can operate in 3 different technologies:
 - LoRa
 - Sub 1 GHz
 - 2.4 GHz
 
-# Compatible Protocols
+## Compatible Protocols
 
 Compatible Protocols:
 - Thread
@@ -51,9 +49,10 @@ Compatible Protocols:
 - Amazon Sidewalk (Work in progress)
 - mioty® (Work in progress)
 
-# Compatible Software
+## Compatible Software
 
 CatSniffer can work with a variety of first- and third-party software like
+- Catnip (Recommended)
 - PyCatSniffer
 - Catnip Uploader
 - Cativity
@@ -63,7 +62,7 @@ CatSniffer can work with a variety of first- and third-party software like
 - zigbee2mqtt
 - Z-Stack-firmware
 
-# Technical Specifications
+## Technical Specifications
 
 - [CC1352P7](https://www.ti.com/lit/ds/symlink/cc1352p7.pdf?ts=1695751404524&ref_url=https%253A%252F%252Fwww.ti.com%252Fproduct%252FCC1352P7%253Futm_source%253Dgoogle%2526utm_medium%253Dcpc%2526utm_campaign%253Depd-null-null-GPN_EN-cpc-pf-google-wwe%2526utm_content%253DCC1352P7%2526ds_k%253DCC1352P7%2526DCM%253Dyes%2526gclid%253DCjwKCAjwgsqoBhBNEiwAwe5w06X253EPyg3Rsym66zMnJBIE7DvImc5pmMNvJZkujitI_28IG7wIrBoCz1MQAvD_BwE%2526gclsrc%253Daw.ds)
   - Powerful 48-MHz Arm® Cortex®-M4F processor
@@ -112,6 +111,24 @@ CatSniffer can work with a variety of first- and third-party software like
   - 433 MHz up to 13 dBm
   - 2.4 GHz up to 10 dBm
 
-# Schematics
+## Schematics
 
 All schematics for the board can be found in the [hardware](https://github.com/ElectronicCats/CatSniffer/tree/master/hardware) section of the main repository. You can open, inspect, and modify the schematics using [KiCad](https://www.kicad.org/) or any similar software.
+
+## Bootloader Mode
+
+It is important to understand how to put each MCU in bootloader mode, since each one works differently.
+
+### CC1352P7
+
+<p align="center"> <img src="https://github.com/ElectronicCats/CatSniffer/assets/139595394/b327423f-958e-4eea-bf0c-5da9036036a7" /> <br><i>Bootloader Mode CC1352</i></br>
+</p>
+
+With the current version of Catnip Uploader, it is not necessary to put the board inthe  bootloader manually. The RP2040 will put the CC1352P7 in bootloader mode. 
+
+### RP2040
+
+<p align="center"> <img src="https://github.com/ElectronicCats/CatSniffer/assets/139595394/a08f5724-6a78-49b3-b9c4-6663c470f057" /> <br><i>Bootloader Mode RP2040</i></br>
+</p>
+
+Having the RP2040 in bootloader mode is needed to load firmware using the `.UF2` method. Using the Arduino IDE, it might not be needed. 
