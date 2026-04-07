@@ -47,7 +47,15 @@
   - [Capture Workflow](https://github.com/ElectronicCats/CatSniffer/wiki/05.-Catnip-Wireshark-Integration#capture-workflow)
 
 ---
+
 - [Restore the CC1352](https://github.com/ElectronicCats/CatSniffer/wiki/07.-Restore-CC1352)
 - [FAQs](https://github.com/ElectronicCats/CatSniffer/wiki/08.-FAQs)
+
+---
+## Legacy Docummentation
+
+### CatSniffer V3.X
+
+### CatSniffer V1.X & V2.X
 - [Legacy Documentation (CatSniffer v1.x and v2.x)](https://github.com/ElectronicCats/CatSniffer/wiki/09.-Legacy-Documentation-(CatSniffer-V1.x-and-V2.x))
 
