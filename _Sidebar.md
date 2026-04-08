@@ -58,6 +58,8 @@
 - [Supported Software](https://github.com/ElectronicCats/CatSniffer/wiki/02.-Supported-Software)
 - [Hands‐On](https://github.com/ElectronicCats/CatSniffer/wiki/03.-Hands%E2%80%90On)
 - [Development Reference](https://github.com/ElectronicCats/CatSniffer/wiki/04.-Development-Reference)
+- [Useful Links](https://github.com/ElectronicCats/CatSniffer/wiki/05.-Useful-Links)
+- [IoT Protocols](https://github.com/ElectronicCats/CatSniffer/wiki/06.-IoT-Protocols)
 
 ### CatSniffer V1.X & V2.X
 - [Legacy Documentation (CatSniffer v1.x and v2.x)](https://github.com/ElectronicCats/CatSniffer/wiki/09.-Legacy-Documentation-(CatSniffer-V1.x-and-V2.x))
