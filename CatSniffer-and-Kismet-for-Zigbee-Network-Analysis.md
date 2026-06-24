@@ -76,4 +76,18 @@ Expected flashing output:
 ℹ Device response: identifyIdentifying board...
 ✓ Identification command sent to device #1!
 ```
-5.
+
+## Operation and Data Collection
+
+Because Kismet does not auto-detect the CatSniffer by default, the device must be explicitly defined as a data source when launching the service.
+
+### Launching Kismet with CatSniffer
+
+1. Connect the flashed CatSniffer to the host system and initialize Kismet from the terminal, specifying the correct serial port (/dev/ttyACMXX), a custom source name, and channel parameters.
+
+**Command:**
+
+```bash
+kismet -c "catsniffer_zigbee:device=/dev/ttyACMXX,name=Source_Name,channel_hop=false/true,channel=XX"
+```
+
