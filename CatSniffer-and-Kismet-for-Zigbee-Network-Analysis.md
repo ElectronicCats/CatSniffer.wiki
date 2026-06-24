@@ -1,5 +1,11 @@
 # CatSniffer and Kismet for Zigbee Network Analysis
 
+Find the full video in YouTube:
+
+<a href="https://www.youtube.com/watch?v=-_FEknvyFHk">
+ <img width=85% src="https://hackster.imgix.net/uploads/attachments/1959612/_yExRp1mwCq.blob?auto=compress%2Cformat&w=900&h=675&fit=min" />
+</a>
+
 ## Overview
 
 ### What is Kismet?
@@ -91,3 +97,40 @@ Because Kismet does not auto-detect the CatSniffer by default, the device must b
 kismet -c "catsniffer_zigbee:device=/dev/ttyACMXX,name=Source_Name,channel_hop=false/true,channel=XX"
 ```
 
+Usage example:
+
+```bash
+kismet -c "catsniffer_zigbee:device=/dev/ttyACM0,name=Peqe,channel_hop=true,channel=25"
+```
+
+Setting `channel_hop=true` forces the CatSniffer to cycle through valid Zigbee channels automatically to map the entire environment.
+
+2. Once initialized, Kismet will display an IP address and port in the terminal console.
+
+3. Open a web browser and navigate to the provided address (e.g., `hhtp://localhost:2501`). Otherwise, open the IP address by clicking on the terminal console.
+
+### Navigating the Web Dashboard
+
+1. Create an admin username and password upon first login.
+
+<img width=80% src="https://github.com/user-attachments/assets/b7dbe29a-35e2-46f8-be0a-babf8f17bd9d" />
+
+2. Navigate to the `Hamburge Menu > Data Sources` to monitor device connection status, modify channel lists, or adjust channel-hopping parameters. 
+
+<img width=85% src="https://github.com/user-attachments/assets/7643342d-0ef4-4ac2-bccc-fd68d8ab3a32" />
+
+3. Click on the individual packets or device nodes within the dashboard to access deep inspection views, device IDs, and signal metadata.
+
+**Use case example**: By analyzing the "Seen By" matrices and Signal Graphs within Kismet, administrators can track down physical device locations within a facility. If a sensor reports a weak signal, Kismet can identify the exact Zigbee Router node it is hopping through, isolating mesh topology and connectivity faults that standard consumer applications mask.
+
+## Packet Analysis via Wireshark Export
+
+For deep packet inspection, raw data can be converted to standard network analysis formats. Kismet stores all packet captures natively in an SQLite-based `.kismet` database file. This can be converted to a Wireshark-compatible PCAP-NG file using the integrated conversion utility.
+
+Command:
+
+```bash
+kismetdb_to_pcap --in your_log_file.kismet --out zigbee_capture.pcapng
+```
+
+Once opened in Wireshark, operators can inspect Zigbee Cluster Library (ZCL) commands. If the network's Trust Center Link Key is known, traffic can be fully decrypted to audit plain-text exposure of commands (e.g., smart lock states or sensor alerts).
