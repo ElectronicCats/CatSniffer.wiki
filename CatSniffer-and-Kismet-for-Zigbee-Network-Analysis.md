@@ -127,7 +127,7 @@ Setting `channel_hop=true` forces the CatSniffer to cycle through valid Zigbee c
 
 For deep packet inspection, raw data can be converted to standard network analysis formats. Kismet stores all packet captures natively in an SQLite-based `.kismet` database file. This can be converted to a Wireshark-compatible PCAP-NG file using the integrated conversion utility.
 
-Command:
+**Command**:
 
 ```bash
 kismetdb_to_pcap --in your_log_file.kismet --out zigbee_capture.pcapng
