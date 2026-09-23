@@ -56,6 +56,10 @@
 
 ---
 
+# [CatSniffer and Bettercap (Linux)](https://github.com/ElectronicCats/CatSniffer/wiki/CatSniffer-and-Bettercap-(Linux))
+
+---
+
 - [Restore the CC1352](https://github.com/ElectronicCats/CatSniffer/wiki/07.-Restore-CC1352)
 - [FAQs](https://github.com/ElectronicCats/CatSniffer/wiki/08.-FAQs)
 
