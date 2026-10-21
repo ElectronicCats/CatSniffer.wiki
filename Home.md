@@ -51,7 +51,7 @@ Compatible Protocols:
 
 CatSniffer can work with a variety of first- and third-party software like
 - [**Catnip**](https://github.com/ElectronicCats/CatSniffer/wiki/01.-Catnip) (Recommended)
-- PyCatSniffer
+- PyCatSniffer (Legacy)
 - Catnip Uploader
 - Cativity
 - Sniffle
