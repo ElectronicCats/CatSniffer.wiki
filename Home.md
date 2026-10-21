@@ -159,9 +159,13 @@ It is important to understand how to put each MCU in bootloader mode, since each
 
 Having the RP2040 in bootloader mode is needed to load firmware using the `.UF2` method.
 
+### SAMD21
+
+To enter bootloader mode in the CatSniffer V1.X and V2.X simply double tap the RESET1 button on the board.
+
 ### CC1352P7
 
 <p align="center"> <img src="https://github.com/ElectronicCats/CatSniffer/assets/139595394/b327423f-958e-4eea-bf0c-5da9036036a7" width=90% /> <br><i>Bootloader Mode CC1352</i></br>
 </p>
 
-With the current version of Catnip Uploader, it is not necessary to put the board in the bootloader manually. The RP2040 will put the CC1352P7 in bootloader mode. 
+With the current version of Catnip Uploader, it is not necessary to put the board in the bootloader manually. The RP2040/SAMD21 will put the CC1352P7 in bootloader mode. 
