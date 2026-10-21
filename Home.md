@@ -62,52 +62,73 @@ CatSniffer can work with a variety of first- and third-party software like
 
 ## Technical Specifications
 
-- [CC1352P7](https://www.ti.com/lit/ds/symlink/cc1352p7.pdf?ts=1695751404524&ref_url=https%253A%252F%252Fwww.ti.com%252Fproduct%252FCC1352P7%253Futm_source%253Dgoogle%2526utm_medium%253Dcpc%2526utm_campaign%253Depd-null-null-GPN_EN-cpc-pf-google-wwe%2526utm_content%253DCC1352P7%2526ds_k%253DCC1352P7%2526DCM%253Dyes%2526gclid%253DCjwKCAjwgsqoBhBNEiwAwe5w06X253EPyg3Rsym66zMnJBIE7DvImc5pmMNvJZkujitI_28IG7wIrBoCz1MQAvD_BwE%2526gclsrc%253Daw.ds)
-  - Powerful 48-MHz Arm® Cortex®-M4F processor
-  - 704KB flash program memory
-  - 256KB of ROM for protocols and library functions
-  - 8KB of cache SRAM
-  - 144KB of ultra-low leakage SRAM with parity for high-reliability operation
-  - Dual-band Sub-1 GHz and 2.4 GHz operation
-  - Dynamic multiprotocol manager (DMM) driver
-  - Programmable radio includes support for 2-(G)FSK, 4-(G)FSK, MSK, OOK, Bluetooth® 5.2 Low Energy, IEEE 802.15.4 PHY and MAC
-  - Supports over-the-air upgrade (OTA)
-
-- [RP 2040](https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf?_gl=1*8qarpc*_ga*MjA3MjE5NzA2OC4xNjk1NzUyMDM5*_ga_22FD70LWDS*MTY5NTc1MjAzOS4xLjAuMTY5NTc1MjAzOS4wLjAuMA..)
-  - Dual ARM Cortex-M0+ @ 133MHz
-  - 264 kB on-chip SRAM in six independent banks
-  - Support for up to 16MB of off-chip Flash memory via dedicated QSPI bus
-  - DMA controller
-  - Fully-connected AHB crossbar
-  - Interpolator and integer divider peripherals
-  - On-chip programmable LDO to generate core voltage
-  - 2 on-chip PLLs to generate USB and core clocks
-  - 30 GPIO pins, 4 of which can be used as analogue inputs
-  - 2 UARTs
-  - 2 SPI controllers
-  - 2 I2C controllers
-  - 16 PWM channels
-  - USB 1.1 controller and PHY, with host and device support
-  - 8 PIO state machines
-    
-
-- [SX1262](https://semtech.my.salesforce.com/sfc/p/#E0000000JelG/a/2R000000Un7F/yT.fKdAr9ZAo3cJLc4F2cBdUsMftpT2vsOICP7NmvMo)
-  - LoRa and FSK Modem
-  - 170 dB maximum link budget (SX1262/68)
-  - +22dBm or +15dBm high efficiency PA
-  - Low RX current of 4.6 mA
-  - Integrated DC-DC converter and LDO
-  - Programmable bit rate up to 62.5 LoRa and kbps FSK
-  - High sensitivity: down to -148dBm
-  - 88dB blocking immunity at 1MHz offset
-  - Co-channel rejection of 19 in LoRa mode
-  - FSK, GFSK, MSK, GMSK, LoRa and Long Range FHSS modulations
-  - Built-in bit synchronizer for clock recovery
-  - Automatic Channel Activity Detection (CAD) with ultra-fast AFC
-
-- Supported antennas
-  - 433 MHz up to 13 dBm
-  - 2.4 GHz up to 10 dBm
+<table>
+  <thead>
+    <tr>
+      <th colspan="3">Board</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Name</td>
+      <td colspan="2">CatSniffer</td>
+    </tr>
+    <tr>
+      <th colspan="3">Version</th>
+    </tr>
+    <tr>
+      <td>V1</td>
+      <td>V2</td>
+      <td>V3</td>
+    </tr>
+    <tr>
+      <th colspan="3">Microcontroller</th>
+    </tr>
+    <tr>
+      <td><a href="https://onlinedocs.microchip.com/oxy/GUID-22527069-B4D6-49B9-BACC-3AF1C52EB48C-en-US-21/index.html">SAMD21E18A</a></td>
+      <td><a href="https://onlinedocs.microchip.com/oxy/GUID-22527069-B4D6-49B9-BACC-3AF1C52EB48C-en-US-21/index.html">SAMD21E18A</a></td>
+      <td><a href="https://pip-assets.raspberrypi.com/categories/814-rp2040/documents/RP-008371-DS-1-rp2040-datasheet.pdf?disposition=inline">RP2040 (Dual-core ARM Cortex M0+)</a></td>
+    </tr>
+    <tr>
+      <th colspan="3">RF Communication</th>
+    </tr>
+    <tr>
+      <td colspan="3"><a href="https://semtech.my.salesforce.com/sfc/p/#E0000000JelG/a/RQ000008nKCH/hp2iKwMDKWl34g1D3LBf_zC7TGBRIo2ff5LMnS8r19s">SX1262 LoRa Transceivers</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://www.ti.com/lit/ds/symlink/cc1352r.pdf?ts=1792605030667&ref_url=https%253A%252F%252Fwww.ti.com%252Fproduct%252FCC1352R">CC1352R multiband wireless MCU</a></td>
+      <td><a href="https://www.ti.com/lit/ds/symlink/cc1352p.pdf?ts=1792605087177&ref_url=https%253A%252F%252Fwww.ti.com%252Fproduct%252FCC1352P">CC1352P multiband wireless MCU</a></td>
+      <td><a href="https://www.ti.com/lit/ds/symlink/cc1352p7.pdf?ts=1695751404524&ref_url=https%253A%252F%252Fwww.ti.com%252Fproduct%252FCC1352P7%253Futm_source%253Dgoogle%2526utm_medium%253Dcpc%2526utm_campaign%253Depd-null-null-GPN_EN-cpc-pf-google-wwe%2526utm_content%253DCC1352P7%2526ds_k%253DCC1352P7%2526DCM%253Dyes%2526gclid%253DCjwKCAjwgsqoBhBNEiwAwe5w06X253EPyg3Rsym66zMnJBIE7DvImc5pmMNvJZkujitI_28IG7wIrBoCz1MQAvD_BwE%2526gclsrc%253Daw.ds">CC1352P7 multiband wireless MCU</a></td>
+    </tr>
+    <tr>
+      <th colspan="3">Compatible antennas</th>
+    </tr>
+    <tr>
+      <td colspan="3">433 MHz up to 13 dBm</td>
+    </tr>
+    <tr>
+      <td colspan="3">2.4 GHz up to 10 dBm</td>
+    </tr>
+    <tr>
+      <th colspan="3">Power &amp; Logic</th>
+    </tr>
+    <tr>
+      <td>I/O Voltage</td>
+      <td colspan="2">3.3V</td>
+    </tr>
+    <tr>
+      <th colspan="3">Dimensions (without the antenna)</th>
+    </tr>
+    <tr>
+      <td>Width</td>
+      <td colspan="2">20 mm</td>
+    </tr>
+    <tr>
+      <td>Length</td>
+      <td colspan="2">112 mm</td>
+    </tr>
+  </tbody>
+</table>
 
 ## Schematics
 
