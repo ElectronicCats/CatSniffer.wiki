@@ -130,9 +130,23 @@ CatSniffer can work with a variety of first- and third-party software like
   </tbody>
 </table>
 
-## Schematics
+## Downloadable resources
 
-All schematics for the board can be found in the [hardware](https://github.com/ElectronicCats/CatSniffer/tree/master/hardware) section of the main repository. You can open, inspect, and modify the schematics using [KiCad](https://www.kicad.org/) or any similar software.
+<table>
+  <thead>
+   <tr>
+      <th colspan="3">CAD Files</th>
+    </tr>
+    <tr>
+      <td colspan="1"><a href="https://github.com/ElectronicCats/CatSniffer/releases#release-v1.2"><b>V1</b></a></td>
+      <td colspan="1"><a href="https://github.com/ElectronicCats/CatSniffer/releases#release-v2.0"><b>V2</b></a></td>
+      <td colspan="1"><a href="https://github.com/ElectronicCats/CatSniffer/tree/master/hardware"><b>V3</b></a></td>
+    </tr>
+    <tr>
+     <th colspan="3"><a href="https://github.com/ElectronicCats/CatSniffer/tree/master/cases"><b>3D cases files</b></a></th>
+    </tr>
+  </thead>
+</table>
 
 ## Bootloader Mode
 
