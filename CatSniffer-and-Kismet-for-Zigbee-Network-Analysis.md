@@ -3,7 +3,7 @@
 Find the full video in YouTube:
 
 <a href="https://www.youtube.com/watch?v=-_FEknvyFHk">
- <img width=85% src="https://hackster.imgix.net/uploads/attachments/1959612/_yExRp1mwCq.blob?auto=compress%2Cformat&w=900&h=675&fit=min" />
+<img width=85% src="https://hackster.imgix.net/uploads/attachments/1959612/_yExRp1mwCq.blob?auto=compress%2Cformat&w=900&h=675&fit=min" />
 </a>
 
 ## Overview
@@ -12,7 +12,7 @@ Find the full video in YouTube:
 
 Kismet is an open-source wireless network discovery and wireless intrusion detection system (WIDS). Unlike tools that rely on active scanning (transmitting probes to elicit responses), Kismet utilizes passive monitoring. Operating as a silent observer, it captures radio frequency (RF) traffic without transmitting data, making it an effective tool for mapping networks stealthily without disrupting the wireless ecosystem.
 
-Kismet features a modular architecture designed to aggregate data from multiple hardware sources simultaneously. Through its web-based dashboard, it visualizes device relationships, manufacturer signatures, and signal metrics in real-time. When applied to the IEEE 802.15.4 standard (the physical layer for Zigbee), Kismet can discover and map smart home devices, sensors, and mesh gateways. Learn more about Kismet on their official website: https://www.kismetwireless.net/
+Kismet features a modular architecture designed to aggregate data from multiple hardware sources simultaneously. Through its web-based dashboard, it visualizes device relationships, manufacturer signatures, and signal metrics in real-time. When applied to the IEEE 802.15.4 standard (the physical layer for Zigbee), Kismet can discover and map smart home devices, sensors, and mesh gateways. Learn more about Kismet on their [**official website**](https://www.kismetwireless.net/).
 
 ## Environment setup
 
@@ -22,6 +22,7 @@ Kismet features a modular architecture designed to aggregate data from multiple 
 
 >[!Note]
 > If using Linux, it is recommended to first check and update the system repository lists:
+>
 >```bash
 >sudo apt update && sudo apt upgrade
 >```
@@ -41,9 +42,9 @@ To interface with Kismet, the CatSniffer must be flashed with the specific Texas
 
 3. Verify  hardware detection by sending the command:
 
-```bash
-catnip devices
-```
+    ```bash
+    catnip devices
+    ```
 
 4. Flash the sniffer firmware by using the command:
 
@@ -91,19 +92,19 @@ Because Kismet does not auto-detect the CatSniffer by default, the device must b
 
 1. Connect the flashed CatSniffer to the host system and initialize Kismet from the terminal, specifying the correct serial port (/dev/ttyACMXX), a custom source name, and channel parameters.
 
-**Command:**
+    **Command:**
 
-```bash
-kismet -c "catsniffer_zigbee:device=/dev/ttyACMXX,name=Source_Name,channel_hop=false/true,channel=XX"
-```
+    ```bash
+    kismet -c "catsniffer_zigbee:device=/dev/ttyACMXX,name=Source_Name,channel_hop=false/true,channel=XX"
+    ```
 
-Usage example:
+    Usage example:
 
-```bash
-kismet -c "catsniffer_zigbee:device=/dev/ttyACM0,name=Peqe,channel_hop=true,channel=25"
-```
+    ```bash
+    kismet -c "catsniffer_zigbee:device=/dev/ttyACM0,name=Peqe,channel_hop=true,channel=25"
+    ```
 
-Setting `channel_hop=true` forces the CatSniffer to cycle through valid Zigbee channels automatically to map the entire environment.
+    Setting `channel_hop=true` forces the CatSniffer to cycle through valid Zigbee channels automatically to map the entire environment.
 
 2. Once initialized, Kismet will display an IP address and port in the terminal console.
 
@@ -113,11 +114,11 @@ Setting `channel_hop=true` forces the CatSniffer to cycle through valid Zigbee c
 
 1. Create an admin username and password upon first login.
 
-<img width=80% src="https://github.com/user-attachments/assets/b7dbe29a-35e2-46f8-be0a-babf8f17bd9d" />
+    <img width=80% src="https://github.com/user-attachments/assets/b7dbe29a-35e2-46f8-be0a-babf8f17bd9d" />
 
 2. Navigate to the `Hamburge Menu > Data Sources` to monitor device connection status, modify channel lists, or adjust channel-hopping parameters. 
 
-<img width=85% src="https://github.com/user-attachments/assets/7643342d-0ef4-4ac2-bccc-fd68d8ab3a32" />
+    <img width=85% src="https://github.com/user-attachments/assets/7643342d-0ef4-4ac2-bccc-fd68d8ab3a32" />
 
 3. Click on the individual packets or device nodes within the dashboard to access deep inspection views, device IDs, and signal metadata.
 
