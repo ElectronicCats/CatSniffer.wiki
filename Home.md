@@ -28,6 +28,17 @@ flowchart LR
     B-- GPIOs ---E[RF Switch]
 ```
 
+```mermaid
+---
+title: v1.x/v2.x Block Diagram
+---
+flowchart LR
+    A[USB] --- B(SAMD21E17)
+    B-- SPI --- C[SX1262] ---E
+    B-- Serial ---D[CC1352P] ---E
+    B-- GPIOs ---E[RF Switch]
+```
+
 ## Technologies
 
 CatSniffer can operate in 3 different technologies:
