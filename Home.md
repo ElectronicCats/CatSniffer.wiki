@@ -10,6 +10,8 @@
 <p align="center">
   <img src="https://github.com/ElectronicCats/CatSniffer/assets/139595394/3306c400-22ab-4c4b-b6fd-c26df9aac00a">
   <br><i>CatSniffer V3 Anatomy </i></br>
+  <img src="https://user-images.githubusercontent.com/40640735/217364175-6e3af8df-e6b4-4fcd-9515-09ff02639f64.jpg" />
+  <br><i>CatSniffer V1 & 2 Anatomy</i></br>
 </p>
 
 ## Block Diagram
