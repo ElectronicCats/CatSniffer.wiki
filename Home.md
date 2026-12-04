@@ -115,10 +115,14 @@ CatSniffer can work with a variety of first- and third-party software like
       <th colspan="3">Compatible antennas</th>
     </tr>
     <tr>
-      <td colspan="3">433 MHz up to 13 dBm</td>
+      <td colspan="2">868/915 MHz up to 12 dBm (CC1352)</td>
+      <td>868/915 MHz up to 13 dBm (CC1352P7)</td>
     </tr>
     <tr>
-      <td colspan="3">2.4 GHz up to 10 dBm</td>
+      <td colspan="3">868/915 MHz LoRa up to 22 dBm (SX1262)</td>
+    </tr>
+    <tr>
+      <td colspan="3">2.4 GHz up to 5 dBm</td>
     </tr>
     <tr>
       <th colspan="3">Power &amp; Logic</th>
